@@ -1,0 +1,123 @@
+[
+ {
+  "version": "2.15",
+  "result": "HOLDS",
+  "distinct_states": 4930425,
+  "depth_states": 39,
+  "time": "05min 32s",
+  "config": "Hardened",
+  "agrees": true,
+  "differences": []
+ },
+ {
+  "version": "2.15",
+  "result": "VIOLATED",
+  "invariant": "NoBypass",
+  "actions": [
+   "Suggest",
+   "Request",
+   "DirectInstall"
+  ],
+  "bad_records": [
+   [
+    "good",
+    "reqfile",
+    "FALSE",
+    "TRUE"
+   ]
+  ],
+  "installed": [
+   "good"
+  ],
+  "distinct_states": null,
+  "depth_states": 4,
+  "time": "00s",
+  "config": "Naive",
+  "agrees": true,
+  "differences": []
+ },
+ {
+  "version": "2.15",
+  "result": "VIOLATED",
+  "invariant": "NoBypass",
+  "actions": [
+   "Register",
+   "Suggest",
+   "Tick",
+   "Tick",
+   "Admit",
+   "Request",
+   "GateApprove",
+   "Detect",
+   "FetchInstall"
+  ],
+  "bad_records": [
+   [
+    "squat",
+    "altindex",
+    "TRUE",
+    "FALSE"
+   ]
+  ],
+  "installed": [
+   "squat"
+  ],
+  "distinct_states": null,
+  "depth_states": 10,
+  "time": "02s",
+  "config": "NonAtomic",
+  "agrees": true,
+  "differences": []
+ },
+ {
+  "version": "2.15",
+  "result": "VIOLATED",
+  "invariant": "InstalledWereTrusted",
+  "actions": [
+   "Suggest",
+   "Request",
+   "DirectInstall"
+  ],
+  "bad_records": [
+   [
+    "squat",
+    "altindex",
+    "FALSE",
+    "FALSE"
+   ]
+  ],
+  "installed": [
+   "squat"
+  ],
+  "distinct_states": null,
+  "depth_states": 4,
+  "time": "00s",
+  "config": "NaiveUntrusted",
+  "agrees": true,
+  "differences": []
+ },
+ {
+  "version": "2.15",
+  "result": "VIOLATED",
+  "invariant": "NoAdversarialInstall",
+  "actions": [
+   "Register",
+   "Suggest",
+   "Tick",
+   "Tick",
+   "Admit",
+   "Request",
+   "GateInstall"
+  ],
+  "bad_records": [],
+  "installed": [
+   "squat"
+  ],
+  "distinct_states": null,
+  "depth_states": 8,
+  "time": "01s",
+  "config": "HardenedSquat",
+  "agrees": true,
+  "differences": []
+ }
+]

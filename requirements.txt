@@ -1,0 +1,10 @@
+# Versions used for every run reported in the paper (Python 3.13.18, CPU).
+torch==2.15.0
+transformers==5.27.1
+tokenizers==0.23.3
+packaging==26.3
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+pytest==9.1.1
+# optional, for multi-GPU 7B runs: accelerate

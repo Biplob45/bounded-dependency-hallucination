@@ -1,0 +1,31 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -XX:+IgnoreUnrecognizedVMOptions -XX:-UseBASE64Intrinsics -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=36435 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
+TLC2 Version 2.15 of Day Month 20?? (rev: d5b5a7f)
+Running breadth-first search Model-Checking with fp 100 and seed -5561281121884296932 with 1 worker on 4 cores with 7282MB heap and 64MB offheap memory [pid: 1192] (Linux 6.18.44-fc-v2641 amd64, Ubuntu 21.0.13.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /tmp/tlcview/MCInstall.tla
+Parsing file /tmp/tlcview/InstallPipeline.tla
+Parsing file /tmp/Naturals.tla
+Parsing file /tmp/FiniteSets.tla
+Parsing file /tmp/Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module InstallPipeline
+Semantic processing of module MCInstall
+Starting... (2026-12-16 14:39:04)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-16 14:39:05.
+Progress(12) at 2026-12-16 14:39:08: 639,672 states generated (639,672 s/min), 99,573 distinct states found (99,573 ds/min), 46,521 states left on queue.
+Progress(19) at 2026-12-16 14:40:08: 14,138,743 states generated (13,499,071 s/min), 1,380,016 distinct states found (1,280,443 ds/min), 303,199 states left on queue.
+Progress(22) at 2026-12-16 14:41:08: 27,335,337 states generated (13,196,594 s/min), 2,432,960 distinct states found (1,052,944 ds/min), 380,578 states left on queue.
+Progress(25) at 2026-12-16 14:42:08: 38,897,295 states generated (11,561,958 s/min), 3,281,478 distinct states found (848,518 ds/min), 373,896 states left on queue.
+Progress(27) at 2026-12-16 14:43:08: 50,062,393 states generated (11,165,098 s/min), 4,036,704 distinct states found (755,226 ds/min), 318,791 states left on queue.
+Progress(30) at 2026-12-16 14:44:08: 61,070,209 states generated (11,007,816 s/min), 4,682,697 distinct states found (645,993 ds/min), 157,872 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 1.6E-5
+  based on the actual fingerprints:  val = 1.3E-6
+66507941 states generated, 4930425 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 39.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 14 and the 95th percentile is 4).
+Finished in 05min 32s at (2026-12-16 14:44:37)

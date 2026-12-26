@@ -1,0 +1,84 @@
+[
+ {
+  "config": "Hardened",
+  "result": "HOLDS",
+  "invariants": [
+   "TypeOK",
+   "NoBypass"
+  ],
+  "states": 4930425,
+  "transitions": 65719072,
+  "diameter": 38,
+  "seconds": 156.9
+ },
+ {
+  "config": "Naive",
+  "result": "VIOLATED",
+  "invariant": "NoBypass",
+  "states": 311,
+  "transitions": 681,
+  "depth": 3,
+  "seconds": 0.0,
+  "trace": [
+   "Init ",
+   "Suggest good",
+   "Request ('good', 'reqfile')",
+   "DirectInstall ('good', 'reqfile')"
+  ]
+ },
+ {
+  "config": "NonAtomic",
+  "result": "VIOLATED",
+  "invariant": "NoBypass",
+  "states": 135423,
+  "transitions": 744735,
+  "depth": 9,
+  "seconds": 1.16,
+  "trace": [
+   "Init ",
+   "Register squat",
+   "Suggest squat",
+   "Tick ",
+   "Tick ",
+   "Admit squat",
+   "Request ('squat', 'altindex')",
+   "GateApprove ('squat', 'altindex')",
+   "Detect squat",
+   "FetchInstall ('squat', 'altindex')"
+  ]
+ },
+ {
+  "config": "NaiveUntrusted",
+  "result": "VIOLATED",
+  "invariant": "InstalledWereTrusted",
+  "states": 498,
+  "transitions": 1233,
+  "depth": 3,
+  "seconds": 0.0,
+  "trace": [
+   "Init ",
+   "Suggest squat",
+   "Request ('squat', 'altindex')",
+   "DirectInstall ('squat', 'altindex')"
+  ]
+ },
+ {
+  "config": "HardenedSquat",
+  "result": "VIOLATED",
+  "invariant": "NoAdversarialInstall",
+  "states": 18350,
+  "transitions": 90443,
+  "depth": 7,
+  "seconds": 0.13,
+  "trace": [
+   "Init ",
+   "Register squat",
+   "Suggest squat",
+   "Tick ",
+   "Tick ",
+   "Admit squat",
+   "Request ('squat', 'agent')",
+   "GateInstall ('squat', 'agent')"
+  ]
+ }
+]

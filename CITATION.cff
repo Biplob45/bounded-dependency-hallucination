@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Bounded Dependency Hallucination: code, data and results"
+abstract: "Code, datasets (where their licences allow redistribution), fetch scripts, result files, TLA+ specification and Kaggle notebook for the paper 'Bounded Dependency Hallucination: Certified Trust-Gated Decoding, Squat Amplification, and a Model-Checked Install Gate for LLM-Generated Code'."
+type: software
+authors:
+  - family-names: "Biplob"
+    given-names: "Md. Badiuzzaman"
+    email: "biplob.cse@iiuc.ac.bd"
+    affiliation: "International Islamic University Chittagong; University of Chittagong"
+    orcid: "https://orcid.org/0009-0007-2980-0393"
+  - family-names: "Rahman"
+    given-names: "Atiqur"
+    email: "atiqcse09@cu.ac.bd"
+    affiliation: "University of Chittagong"
+    orcid: "https://orcid.org/0000-0002-9714-3141"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT
+keywords:
+  - software supply chain security
+  - package hallucination
+  - slopsquatting
+  - constrained decoding
+  - large language models
+  - model checking
+  - TLA+

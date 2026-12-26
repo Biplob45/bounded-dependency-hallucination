@@ -1,0 +1,331 @@
+{
+ "T_size": 14539,
+ "decisions": {
+  "huggingface-cli": {
+   "allowed": false,
+   "reason": "name not in trusted index T"
+  },
+  "reqeusts": {
+   "allowed": false,
+   "reason": "name not in trusted index T"
+  },
+  "numpyy": {
+   "allowed": false,
+   "reason": "name not in trusted index T"
+  },
+  "git+https://example.org/x.git": {
+   "allowed": false,
+   "reason": "unsupported requirement form (URL/VCS/path/marker refused)"
+  },
+  "https://example.org/x.whl": {
+   "allowed": false,
+   "reason": "unsupported requirement form (URL/VCS/path/marker refused)"
+  },
+  "./local.whl": {
+   "allowed": false,
+   "reason": "unsupported requirement form (URL/VCS/path/marker refused)"
+  },
+  "numpy @ https://example.org/numpy.whl": {
+   "allowed": false,
+   "reason": "unsupported requirement form (URL/VCS/path/marker refused)"
+  },
+  "requests": {
+   "allowed": true,
+   "reason": "ok"
+  },
+  "Requests": {
+   "allowed": true,
+   "reason": "ok"
+  },
+  "scikit_learn": {
+   "allowed": true,
+   "reason": "ok"
+  }
+ },
+ "overhead": [
+  {
+   "name": "boto3",
+   "version": "1.45.3",
+   "attested": false,
+   "baseline_s": 1.2657522890003747,
+   "gated_s": 1.1895258420008759,
+   "check_s": 0.19966862199908064,
+   "overhead_pct": -6.022224700829777
+  },
+  {
+   "name": "packaging",
+   "version": "26.4",
+   "attested": true,
+   "baseline_s": 0.760927649000223,
+   "gated_s": 0.7302973570003815,
+   "check_s": 0.12433875200076727,
+   "overhead_pct": -4.025388227131249
+  },
+  {
+   "name": "typing-extensions",
+   "version": "4.16.0",
+   "attested": true,
+   "baseline_s": 0.6959843540007569,
+   "gated_s": 0.7471230589999323,
+   "check_s": 0.147443731999374,
+   "overhead_pct": 7.3476802610881355
+  },
+  {
+   "name": "certifi",
+   "version": "2026.11.20",
+   "attested": true,
+   "baseline_s": 0.7179143710000062,
+   "gated_s": 0.7305228509994777,
+   "check_s": 0.1485738820010738,
+   "overhead_pct": 1.7562651631988777
+  },
+  {
+   "name": "idna",
+   "version": "3.22",
+   "attested": true,
+   "baseline_s": 0.6709348949989362,
+   "gated_s": 0.7115571659996931,
+   "check_s": 0.12617134399988572,
+   "overhead_pct": 6.054577173366619
+  },
+  {
+   "name": "urllib3",
+   "version": "2.8.1",
+   "attested": true,
+   "baseline_s": 0.6730429920007737,
+   "gated_s": 0.7395627860005334,
+   "check_s": 0.1361885339993023,
+   "overhead_pct": 9.883439065610723
+  },
+  {
+   "name": "charset-normalizer",
+   "version": "3.5.3",
+   "attested": true,
+   "baseline_s": 0.8846542579995003,
+   "gated_s": 0.9356679379998241,
+   "check_s": 0.2029795460002788,
+   "overhead_pct": 5.766510423595634
+  },
+  {
+   "name": "requests",
+   "version": "2.34.2",
+   "attested": true,
+   "baseline_s": 0.7613783460001287,
+   "gated_s": 0.7428568199993606,
+   "check_s": 0.13290920100007497,
+   "overhead_pct": -2.4326310431692963
+  },
+  {
+   "name": "pluggy",
+   "version": "1.7.0",
+   "attested": true,
+   "baseline_s": 0.7223214320001716,
+   "gated_s": 0.7062191999993956,
+   "check_s": 0.12281723500018416,
+   "overhead_pct": -2.229233591503368
+  },
+  {
+   "name": "python-dateutil",
+   "version": "4.0.0",
+   "attested": true,
+   "baseline_s": 0.6560891030003404,
+   "gated_s": 0.7423648740004865,
+   "check_s": 0.11821406099988963,
+   "overhead_pct": 13.150008223822198
+  },
+  {
+   "name": "pycparser",
+   "version": "3.12",
+   "attested": false,
+   "baseline_s": 0.664214456000991,
+   "gated_s": 0.7003710209992278,
+   "check_s": 0.11394462200041744,
+   "overhead_pct": 5.443507691163947
+  },
+  {
+   "name": "pygments",
+   "version": "2.21.0",
+   "attested": false,
+   "baseline_s": 0.8239739709988498,
+   "gated_s": 0.7723521449988766,
+   "check_s": 0.1536467599999014,
+   "overhead_pct": -6.264982610724396
+  },
+  {
+   "name": "pydantic",
+   "version": "2.14.4",
+   "attested": true,
+   "baseline_s": 0.8681501040009607,
+   "gated_s": 0.8938696659988636,
+   "check_s": 0.190094505000161,
+   "overhead_pct": 2.962570859505935
+  },
+  {
+   "name": "click",
+   "version": "8.5.1",
+   "attested": true,
+   "baseline_s": 0.7375462180007162,
+   "gated_s": 0.7356622849983978,
+   "check_s": 0.12923009299993282,
+   "overhead_pct": -0.25543253511965575
+  },
+  {
+   "name": "setuptools",
+   "version": "84.2.1",
+   "attested": false,
+   "baseline_s": 0.9160426399994321,
+   "gated_s": 0.8852067669995449,
+   "check_s": 0.16112084399901505,
+   "overhead_pct": -3.366204983635514
+  },
+  {
+   "name": "anyio",
+   "version": "4.16.0",
+   "attested": true,
+   "baseline_s": 0.7054331610015652,
+   "gated_s": 0.7456565620013862,
+   "check_s": 0.14108490899889148,
+   "overhead_pct": 5.701943603375881
+  },
+  {
+   "name": "typing-inspection",
+   "version": "0.4.5",
+   "attested": true,
+   "baseline_s": 0.6455945440011419,
+   "gated_s": 0.7122500450004736,
+   "check_s": 0.11362464600097155,
+   "overhead_pct": 10.324669193489003
+  },
+  {
+   "name": "annotated-types",
+   "version": "0.8.0",
+   "attested": false,
+   "baseline_s": 0.6775546759999997,
+   "gated_s": 0.7254617000016879,
+   "check_s": 0.13362703399980091,
+   "overhead_pct": 7.070576840309214
+  },
+  {
+   "name": "pytest",
+   "version": "9.2.0",
+   "attested": true,
+   "baseline_s": 0.7554509869987669,
+   "gated_s": 0.7910235859999375,
+   "check_s": 0.12467285800084937,
+   "overhead_pct": 4.708789797534365
+  },
+  {
+   "name": "h11",
+   "version": "0.16.0",
+   "attested": false,
+   "baseline_s": 0.6664761870015354,
+   "gated_s": 0.6710005659988383,
+   "check_s": 0.08979010900111462,
+   "overhead_pct": 0.6788508105080165
+  },
+  {
+   "name": "iniconfig",
+   "version": "2.3.1",
+   "attested": true,
+   "baseline_s": 0.6860683510003582,
+   "gated_s": 0.7422799599989958,
+   "check_s": 0.1162129679996724,
+   "overhead_pct": 8.193295743299515
+  },
+  {
+   "name": "botocore",
+   "version": "1.45.3",
+   "attested": false,
+   "baseline_s": 1.4043064180004876,
+   "gated_s": 1.325182163000136,
+   "check_s": 0.2151351730008173,
+   "overhead_pct": -5.634401010073873
+  },
+  {
+   "name": "six",
+   "version": "1.17.0",
+   "attested": false,
+   "baseline_s": 0.7169653090004431,
+   "gated_s": 0.742051862000153,
+   "check_s": 0.14545216400074423,
+   "overhead_pct": 3.4989911903386752
+  },
+  {
+   "name": "attrs",
+   "version": "26.1.0",
+   "attested": true,
+   "baseline_s": 0.6941621440000745,
+   "gated_s": 0.7795919919990411,
+   "check_s": 0.1416712179998285,
+   "overhead_pct": 12.306901022674813
+  },
+  {
+   "name": "httpx",
+   "version": "0.29.0",
+   "attested": false,
+   "baseline_s": 0.7712957660005486,
+   "gated_s": 0.7898692720009421,
+   "check_s": 0.1379398079989187,
+   "overhead_pct": 2.4080912691513885
+  },
+  {
+   "name": "httpcore",
+   "version": "1.0.9",
+   "attested": false,
+   "baseline_s": 0.7739113890002045,
+   "gated_s": 0.7184784090004541,
+   "check_s": 0.12519828099902952,
+   "overhead_pct": -7.162703739424584
+  },
+  {
+   "name": "protobuf",
+   "version": "7.37.0",
+   "attested": false,
+   "baseline_s": 0.983728417999373,
+   "gated_s": 1.0035556389993872,
+   "check_s": 0.18872816000111925,
+   "overhead_pct": 2.0155177625484377
+  },
+  {
+   "name": "python-dotenv",
+   "version": "1.2.4",
+   "attested": true,
+   "baseline_s": 0.6843972320002649,
+   "gated_s": 0.7379003480000392,
+   "check_s": 0.12395216000004439,
+   "overhead_pct": 7.8175529499735905
+  },
+  {
+   "name": "pyjwt",
+   "version": "2.15.1",
+   "attested": true,
+   "baseline_s": 0.6898528020010417,
+   "gated_s": 0.685436239999035,
+   "check_s": 0.11129998999967938,
+   "overhead_pct": -0.6402180275553938
+  },
+  {
+   "name": "s3transfer",
+   "version": "0.19.4",
+   "attested": false,
+   "baseline_s": 0.7150939090006432,
+   "gated_s": 0.7723851519986056,
+   "check_s": 0.13176940500125056,
+   "overhead_pct": 8.011708990505591
+  }
+ ],
+ "overhead_summary": {
+  "n": 30,
+  "median_baseline_s": 0.7174398400002246,
+  "median_check_s": 0.13326811749993794,
+  "median_overhead_pct": 3.230781024922305,
+  "p90_overhead_pct": 9.883439065610723
+ },
+ "attestation_coverage": {
+  "n_checked": 998,
+  "n_attested": 422,
+  "share": 0.4228456913827655,
+  "share_top100": 0.62,
+  "share_top1000": 0.4228456913827655
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+ "status": {
+  "deps": "complete",
+  "package4u": "complete",
+  "bigcodebench": "complete",
+  "inject": "complete",
+  "humaneval": "complete",
+  "mbpp": "complete"
+ },
+ "hours": 5.863846900264422
+}

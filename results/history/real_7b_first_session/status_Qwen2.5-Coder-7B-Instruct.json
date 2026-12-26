@@ -1,0 +1,12 @@
+{
+ "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+ "status": {
+  "deps": "complete",
+  "package4u": "complete",
+  "bigcodebench": "complete",
+  "inject": "complete",
+  "humaneval": "complete",
+  "mbpp": "complete"
+ },
+ "hours": 6.816955210301611
+}

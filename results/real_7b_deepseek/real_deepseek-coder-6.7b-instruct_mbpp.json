@@ -1,0 +1,54 @@
+{
+ "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+ "task": "mbpp",
+ "T": 14539,
+ "R": 964856,
+ "settings": {
+  "task": "mbpp",
+  "n_prompts": 200,
+  "samples": 5,
+  "taus": "0.2",
+  "max_new_tokens": 384,
+  "batch": 4
+ },
+ "runs": {
+  "mbpp|tau=0.2|none": {
+   "pass@1": 0.626,
+   "pass@5": 0.705,
+   "seconds": 2510.728967666626,
+   "n_tasks": 200,
+   "samples": 5,
+   "truncated": 0.063
+  },
+  "mbpp|tau=0.2|trust": {
+   "pass@1": 0.638,
+   "pass@5": 0.715,
+   "seconds": 2746.69007062912,
+   "n_tasks": 200,
+   "samples": 5,
+   "truncated": 0.066
+  },
+  "mbpp|tau=0.2|registry": {
+   "pass@1": 0.639,
+   "pass@5": 0.705,
+   "seconds": 2725.52530837059,
+   "n_tasks": 200,
+   "samples": 5,
+   "truncated": 0.064
+  }
+ },
+ "env": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.27.1",
+  "gpus": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "dtype": "fp16",
+  "load_4bit": false,
+  "as_of": "2026-12-12",
+  "started_utc": "2026-12-22T15:10:04.586089+00:00"
+ },
+ "mask_fix": "2026-12-19"
+}

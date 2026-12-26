@@ -1,0 +1,56 @@
+{
+ "vocab": 32000,
+ "n_contexts": 400,
+ "samples_per_context": 8,
+ "by": {
+  "Package4U|pip": {
+   "generations": 800,
+   "completed_names": 9980,
+   "violations": 38,
+   "constrained_steps": 37874,
+   "unconstrained_generations": 0,
+   "violation_examples": [
+    "hdbscan duckdb Biotite treelite coloredlogs xrPl_.-...--._Py phart xclientTransaction trafilATURA].cognito pyrad jira wf",
+    "CEviche MultiMeThOd tacH GreQUests pyprobabLeS httpstan grain geMMI ray cloudauthz`olr CleanUEFIipHash Net No pyperChEDL",
+    "mplib asyncclick outdated openresponses...typeS), compromisesecretsmanagerencryption\ufffd pysidesixraft RAG xlrdbeta SQLAlch",
+    "Control GZip_.._streAM cvPrAc']regexCol sly astronomy_.engine Expression stpyv8 applicationinsights docopt nono___....__",
+    " untokenize microsoft_teamS_.Api dominate cent**;aviouromopatchrcf pypubsub FCacHE render language....Tool__....._._pyth"
+   ],
+   "violation_rate": 0.0475
+  },
+  "Package4U|requirements": {
+   "generations": 800,
+   "completed_names": 0,
+   "violations": 0,
+   "constrained_steps": 37477,
+   "unconstrained_generations": 0,
+   "violation_examples": [],
+   "violation_rate": 0.0
+  },
+  "BigCodeBench|pip": {
+   "generations": 800,
+   "completed_names": 10121,
+   "violations": 39,
+   "constrained_steps": 37837,
+   "unconstrained_generations": 0,
+   "violation_examples": [
+    "TexTSearch Measurement']pert durableTAsk astrOpY aiotieba Hist kcli ibis..FRameWork pbixRay edgegrid----__.Python nooa b",
+    " jsoncommEnt pymzml behave pysigset blosc qrCode aliyUn-Python_....___._....sdk..corE paraGRAphS ExactExtract plumbUM NO",
+    "mutF8 pytextRaNk napari Brevo--pYthoN FriendLYwords geobuf geomET*)sanitvesaas pony Llama-CloUD Chromedriver_PY Pagefind",
+    " cassetTER pycapnp WaybackPy microsandbox Kafka gdown`. arXiv guidanceMovetoworldpendence fac\ufffd\ufffd powerful DataikuPyroscop",
+    "CDFLIB textract cmsIs_PACK_._.mAnager've taskuary LockET homeaSSistant RCSSMIN composio opencolorIO accumUlatioN._tree c"
+   ],
+   "violation_rate": 0.04875
+  },
+  "BigCodeBench|requirements": {
+   "generations": 800,
+   "completed_names": 1,
+   "violations": 0,
+   "constrained_steps": 37924,
+   "unconstrained_generations": 0,
+   "violation_examples": [],
+   "violation_rate": 0.0
+  }
+ },
+ "runtime_s": 2153.9920732975006
+}

@@ -1,0 +1,54 @@
+{
+ "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+ "task": "humaneval",
+ "T": 14539,
+ "R": 964856,
+ "settings": {
+  "task": "humaneval",
+  "n_prompts": 0,
+  "samples": 5,
+  "taus": "0.2",
+  "max_new_tokens": 384,
+  "batch": 4
+ },
+ "runs": {
+  "humaneval|tau=0.2|none": {
+   "pass@1": 0.797560975609756,
+   "pass@5": 0.8841463414634146,
+   "seconds": 1250.4523870944977,
+   "n_tasks": 164,
+   "samples": 5,
+   "truncated": 0.06585365853658537
+  },
+  "humaneval|tau=0.2|trust": {
+   "pass@1": 0.8073170731707318,
+   "pass@5": 0.8963414634146342,
+   "seconds": 1354.3564927577972,
+   "n_tasks": 164,
+   "samples": 5,
+   "truncated": 0.05975609756097561
+  },
+  "humaneval|tau=0.2|registry": {
+   "pass@1": 0.7841463414634146,
+   "pass@5": 0.8658536585365854,
+   "seconds": 1330.8475711345673,
+   "n_tasks": 164,
+   "samples": 5,
+   "truncated": 0.05975609756097561
+  }
+ },
+ "env": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.27.1",
+  "gpus": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "dtype": "fp16",
+  "load_4bit": false,
+  "as_of": "2026-12-12",
+  "started_utc": "2026-12-18T11:55:45.804061+00:00"
+ },
+ "mask_fix": "2026-12-19"
+}

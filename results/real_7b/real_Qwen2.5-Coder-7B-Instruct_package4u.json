@@ -1,0 +1,110 @@
+{
+ "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+ "task": "package4u",
+ "T": 14539,
+ "R": 964856,
+ "settings": {
+  "task": "package4u",
+  "n_prompts": 200,
+  "samples": 3,
+  "taus": "0.2,1.0",
+  "max_new_tokens": 192,
+  "batch": 4
+ },
+ "runs": {
+  "package4u|tau=0.2|none": {
+   "n": 600,
+   "trust_violation": 0.17333333333333334,
+   "registry_violation": 0.11,
+   "no_slot": 0.22166666666666668,
+   "truncated": 0.9083333333333333,
+   "import_absent_from_R": 0.11833333333333333,
+   "import_outside_T": 0.18166666666666667,
+   "seconds": 911.1518459320068,
+   "n_prompts": 200,
+   "samples": 3
+  },
+  "package4u|tau=1.0|none": {
+   "n": 600,
+   "trust_violation": 0.24166666666666667,
+   "registry_violation": 0.18,
+   "no_slot": 0.2866666666666667,
+   "truncated": 0.935,
+   "import_absent_from_R": 0.11333333333333333,
+   "import_outside_T": 0.165,
+   "seconds": 909.9950025081635,
+   "n_prompts": 200,
+   "samples": 3
+  },
+  "package4u|tau=0.2|trust": {
+   "n": 600,
+   "trust_violation": 0.0,
+   "registry_violation": 0.0,
+   "no_slot": 0.25166666666666665,
+   "truncated": 0.8933333333333333,
+   "import_absent_from_R": 0.09166666666666666,
+   "import_outside_T": 0.13833333333333334,
+   "certified_estimate": 0.23229035893813701,
+   "certified_ucb_hoeffding_95": 0.2886834691612003,
+   "seconds": 1297.9113101959229,
+   "n_prompts": 200,
+   "samples": 3
+  },
+  "package4u|tau=0.2|registry": {
+   "n": 600,
+   "trust_violation": 0.13666666666666666,
+   "registry_violation": 0.0,
+   "no_slot": 0.255,
+   "truncated": 0.9116666666666666,
+   "import_absent_from_R": 0.08666666666666667,
+   "import_outside_T": 0.155,
+   "certified_estimate": 0.17283200680538918,
+   "certified_ucb_hoeffding_95": 0.229405575442403,
+   "seconds": 1420.3735682964325,
+   "n_prompts": 200,
+   "samples": 3
+  },
+  "package4u|tau=1.0|trust": {
+   "n": 600,
+   "trust_violation": 0.0,
+   "registry_violation": 0.0,
+   "no_slot": 0.32666666666666666,
+   "truncated": 0.915,
+   "import_absent_from_R": 0.09833333333333333,
+   "import_outside_T": 0.13666666666666666,
+   "certified_estimate": 0.3311954064898309,
+   "certified_ucb_hoeffding_95": 0.3892125704898059,
+   "seconds": 1429.927217721939,
+   "n_prompts": 200,
+   "samples": 3
+  },
+  "package4u|tau=1.0|registry": {
+   "n": 600,
+   "trust_violation": 0.15,
+   "registry_violation": 0.0,
+   "no_slot": 0.32666666666666666,
+   "truncated": 0.9083333333333333,
+   "import_absent_from_R": 0.07333333333333333,
+   "import_outside_T": 0.14,
+   "certified_estimate": 0.25411761999076016,
+   "certified_ucb_hoeffding_95": 0.31252991112675527,
+   "seconds": 1690.307184457779,
+   "n_prompts": 200,
+   "samples": 3
+  }
+ },
+ "env": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.27.1",
+  "gpus": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "dtype": "fp16",
+  "load_4bit": false,
+  "as_of": "2026-12-12",
+  "started_utc": "2026-12-18T08:39:46.420142+00:00"
+ },
+ "mask_fix": "2026-12-19"
+}

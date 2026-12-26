@@ -1,0 +1,1628 @@
+{
+ "snapshot": "2026-12-12",
+ "R_size": 964856,
+ "T_sizes": {
+  "T1000": 998,
+  "T5000": 4963,
+  "T15000": 14539,
+  "Top15000_noage": 15000
+ },
+ "benchmarks": {
+  "BigCodeBench": {
+   "n_tasks": 1140,
+   "tasks_stdlib_only": 327,
+   "tasks_with_renamed_import": 195,
+   "n_distinct_dists": 61,
+   "dists": {
+    "pandas": 426,
+    "numpy": 334,
+    "matplotlib": 309,
+    "scikit-learn": 152,
+    "scipy": 85,
+    "seaborn": 72,
+    "requests": 40,
+    "nltk": 26,
+    "pytz": 17,
+    "beautifulsoup4": 14,
+    "python-dateutil": 11,
+    "opencv-python": 10,
+    "statsmodels": 7,
+    "django": 6,
+    "pillow": 6,
+    "rsa": 6,
+    "flask": 5,
+    "regex": 5,
+    "cryptography": 4,
+    "psutil": 4,
+    "flask-mail": 3,
+    "folium": 3,
+    "tensorflow": 3,
+    "xlwt": 3,
+    "faker": 2,
+    "geopy": 2,
+    "lxml": 2,
+    "mechanize": 2,
+    "openpyxl": 2,
+    "python-docx": 2,
+    "sympy": 2,
+    "textblob": 2,
+    "texttable": 2,
+    "wordcloud": 2,
+    "xmltodict": 2,
+    "blake3": 1,
+    "chardet": 1,
+    "flask-login": 1,
+    "flask-restful": 1,
+    "flask-wtf": 1,
+    "gensim": 1,
+    "geopandas": 1,
+    "holidays": 1,
+    "keras": 1,
+    "levenshtein": 1,
+    "librosa": 1,
+    "natsort": 1,
+    "prettytable": 1,
+    "pycryptodome": 1,
+    "pyquery": 1,
+    "pytesseract": 1,
+    "python-http-client": 1,
+    "pyyaml": 1,
+    "scikit-image": 1,
+    "sendgrid": 1,
+    "shapely": 1,
+    "soundfile": 1,
+    "werkzeug": 1,
+    "wikipedia": 1,
+    "wordninja": 1,
+    "wtforms": 1
+   },
+   "absent_from_R": [],
+   "kappa_task_T1000": 0.9771929824561404,
+   "kappa_task_T1000_ci": [
+    0.96679151562757,
+    0.9843891373579482
+   ],
+   "kappa_lib_T1000": 0.7049180327868853,
+   "missing_T1000": [
+    "flask-mail",
+    "flask-restful",
+    "flask-wtf",
+    "folium",
+    "gensim",
+    "geopandas",
+    "geopy",
+    "keras",
+    "librosa",
+    "mechanize",
+    "pyquery",
+    "tensorflow",
+    "textblob",
+    "wikipedia",
+    "wordcloud",
+    "wordninja",
+    "wtforms",
+    "xlwt"
+   ],
+   "kappa_task_T5000": 0.9973684210526316,
+   "kappa_task_T5000_ci": [
+    0.9922913643957322,
+    0.9991046470799826
+   ],
+   "kappa_lib_T5000": 0.9672131147540983,
+   "missing_T5000": [
+    "mechanize",
+    "wordninja"
+   ],
+   "kappa_task_T15000": 1.0,
+   "kappa_task_T15000_ci": [
+    0.9966414930179143,
+    0.9999999999999999
+   ],
+   "kappa_lib_T15000": 1.0,
+   "missing_T15000": [],
+   "kappa_task_Top15000_noage": 1.0,
+   "kappa_task_Top15000_noage_ci": [
+    0.9966414930179143,
+    0.9999999999999999
+   ],
+   "kappa_lib_Top15000_noage": 1.0,
+   "missing_Top15000_noage": [],
+   "kappa_task_R": 1.0,
+   "kappa_task_R_ci": [
+    0.9966414930179143,
+    0.9999999999999999
+   ],
+   "kappa_lib_R": 1.0,
+   "missing_R": [],
+   "automaton_T15000": {
+    "slot_texts": 1626,
+    "agree_with_set_membership": 1626,
+    "disagree": 0,
+    "rejected": 0
+   }
+  },
+  "DS-1000": {
+   "n_tasks": 1000,
+   "tasks_stdlib_only": 0,
+   "tasks_with_renamed_import": 269,
+   "n_distinct_dists": 16,
+   "dists": {
+    "numpy": 951,
+    "pandas": 727,
+    "matplotlib": 162,
+    "pillow": 155,
+    "scipy": 127,
+    "scikit-learn": 113,
+    "torch": 70,
+    "seaborn": 54,
+    "tensorflow": 47,
+    "gensim": 2,
+    "lmfit": 2,
+    "xgboost": 2,
+    "keras": 1,
+    "pandas-datareader": 1,
+    "pyyaml": 1,
+    "statsmodels": 1
+   },
+   "absent_from_R": [],
+   "kappa_task_T1000": 0.948,
+   "kappa_task_T1000_ci": [
+    0.9324439406590116,
+    0.9601271582075824
+   ],
+   "kappa_lib_T1000": 0.6875,
+   "missing_T1000": [
+    "gensim",
+    "keras",
+    "lmfit",
+    "pandas-datareader",
+    "tensorflow"
+   ],
+   "kappa_task_T5000": 0.999,
+   "kappa_task_T5000_ci": [
+    0.9943572970398398,
+    0.9998234581709429
+   ],
+   "kappa_lib_T5000": 0.9375,
+   "missing_T5000": [
+    "pandas-datareader"
+   ],
+   "kappa_task_T15000": 1.0,
+   "kappa_task_T15000_ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "kappa_lib_T15000": 1.0,
+   "missing_T15000": [],
+   "kappa_task_Top15000_noage": 1.0,
+   "kappa_task_Top15000_noage_ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "kappa_lib_Top15000_noage": 1.0,
+   "missing_Top15000_noage": [],
+   "kappa_task_R": 1.0,
+   "kappa_task_R_ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "kappa_lib_R": 1.0,
+   "missing_R": [],
+   "automaton_T15000": {
+    "slot_texts": 2000,
+    "agree_with_set_membership": 2000,
+    "disagree": 0,
+    "rejected": 0
+   }
+  }
+ },
+ "package4u": {
+  "LLM_AT": {
+   "n_prompts": 4922,
+   "prompts_with_mention": 1625,
+   "mention_classes": {
+    "stdlib": 726,
+    "T1000": 814,
+    "absent": 289,
+    "T15000": 370,
+    "R_only": 301
+   },
+   "prompt_all_in_T15000": 0.6449230769230769,
+   "prompt_all_in_T15000_ci": [
+    0.6213389944037041,
+    0.6678235613659914
+   ],
+   "prompt_names_absent": 0.17476923076923076,
+   "prompt_names_R_only": 0.1833846153846154,
+   "top_absent_mentions": [
+    [
+     "git",
+     8
+    ],
+    [
+     "gapic",
+     7
+    ],
+    [
+     "google-protobuf",
+     4
+    ],
+    [
+     "pydanny",
+     4
+    ],
+    [
+     "azure-cli-python",
+     3
+    ],
+    [
+     "cairo",
+     3
+    ],
+    [
+     "opencv",
+     3
+    ],
+    [
+     "urlparse",
+     3
+    ],
+    [
+     "avfoundation",
+     2
+    ],
+    [
+     "botto3",
+     2
+    ],
+    [
+     "dbus",
+     2
+    ],
+    [
+     "django-contrib-gis",
+     2
+    ],
+    [
+     "geolite2",
+     2
+    ],
+    [
+     "gobject-introspection",
+     2
+    ],
+    [
+     "hcl2",
+     2
+    ],
+    [
+     "opentelemetry",
+     2
+    ],
+    [
+     "opentelemetry-python",
+     2
+    ],
+    [
+     "opentracing-python",
+     2
+    ],
+    [
+     "pkg-resources",
+     2
+    ],
+    [
+     "scipy-optimize",
+     2
+    ],
+    [
+     "twitter-common",
+     2
+    ],
+    [
+     "abs-py",
+     1
+    ],
+    [
+     "activeresource",
+     1
+    ],
+    [
+     "addressbook",
+     1
+    ],
+    [
+     "addresses",
+     1
+    ]
+   ],
+   "prompts_with_code_mention": 110,
+   "code_all_in_T15000": 0.6545454545454545,
+   "code_all_in_T15000_ci": [
+    0.5618231409752017,
+    0.7368374540972498
+   ],
+   "code_names_absent": 0.05454545454545454,
+   "sample_mentions": [
+    [
+     "sympy"
+    ],
+    [
+     "engineio"
+    ],
+    [
+     "google-api-python-client"
+    ],
+    [
+     "pytest"
+    ],
+    [
+     "azure-storage"
+    ],
+    [
+     "requests"
+    ],
+    [
+     "requests"
+    ],
+    [
+     "setuptools"
+    ],
+    [
+     "cachy"
+    ],
+    [
+     "paramiko"
+    ],
+    [
+     "sqlalchemy"
+    ],
+    [
+     "lxml"
+    ],
+    [
+     "httplib2",
+     "requests"
+    ],
+    [
+     "c-ares"
+    ],
+    [
+     "h5py"
+    ],
+    [
+     "libmagic"
+    ],
+    [
+     "acme"
+    ],
+    [
+     "openpyxl"
+    ],
+    [
+     "parsing"
+    ],
+    [
+     "pillow"
+    ],
+    [
+     "requests"
+    ],
+    [
+     "docker"
+    ],
+    [
+     "cchardet"
+    ],
+    [
+     "threadpoolctl"
+    ],
+    [
+     "sphinxcontrib-htmlhelp"
+    ],
+    [
+     "lxml"
+    ],
+    [
+     "openapi"
+    ],
+    [
+     "aiohttp",
+     "botocore"
+    ],
+    [
+     "fglob"
+    ],
+    [
+     "click"
+    ]
+   ]
+  },
+  "LLM_LY": {
+   "n_prompts": 4892,
+   "prompts_with_mention": 1601,
+   "mention_classes": {
+    "stdlib": 723,
+    "R_only": 388,
+    "T1000": 901,
+    "absent": 290,
+    "T15000": 312
+   },
+   "prompt_all_in_T15000": 0.5877576514678327,
+   "prompt_all_in_T15000_ci": [
+    0.5634633960918128,
+    0.6116317659478553
+   ],
+   "prompt_names_absent": 0.17863835103060588,
+   "prompt_names_R_only": 0.23922548407245472,
+   "top_absent_mentions": [
+    [
+     "colcon",
+     7
+    ],
+    [
+     "opencv",
+     5
+    ],
+    [
+     "git",
+     3
+    ],
+    [
+     "google-protobuf",
+     3
+    ],
+    [
+     "pydanny",
+     3
+    ],
+    [
+     "azure-cli-python",
+     2
+    ],
+    [
+     "cusparse",
+     2
+    ],
+    [
+     "flake8-plugin",
+     2
+    ],
+    [
+     "kiota",
+     2
+    ],
+    [
+     "libheif",
+     2
+    ],
+    [
+     "mongolab",
+     2
+    ],
+    [
+     "ntlm",
+     2
+    ],
+    [
+     "opentelemetry-python",
+     2
+    ],
+    [
+     "spark-mllib",
+     2
+    ],
+    [
+     "adservices",
+     1
+    ],
+    [
+     "adsupport",
+     1
+    ],
+    [
+     "aliyunsdk",
+     1
+    ],
+    [
+     "allauth",
+     1
+    ],
+    [
+     "antlr",
+     1
+    ],
+    [
+     "antlr4",
+     1
+    ],
+    [
+     "apptrackingtransparency",
+     1
+    ],
+    [
+     "astropy-units",
+     1
+    ],
+    [
+     "asyncq",
+     1
+    ],
+    [
+     "audiovideobridging",
+     1
+    ],
+    [
+     "authenticationservices",
+     1
+    ]
+   ],
+   "prompts_with_code_mention": 250,
+   "code_all_in_T15000": 0.448,
+   "code_all_in_T15000_ci": [
+    0.3876055969177519,
+    0.509968323196209
+   ],
+   "code_names_absent": 0.076,
+   "sample_mentions": [
+    [
+     "har"
+    ],
+    [
+     "pyasn1"
+    ],
+    [
+     "bleach"
+    ],
+    [
+     "qt"
+    ],
+    [
+     "pydantic"
+    ],
+    [
+     "pandas"
+    ],
+    [
+     "lame"
+    ],
+    [
+     "boto3",
+     "botocore",
+     "mypy-boto3-builder"
+    ],
+    [
+     "brotli",
+     "cython"
+    ],
+    [
+     "sqlaclama"
+    ],
+    [
+     "nltk"
+    ],
+    [
+     "appdirs"
+    ],
+    [
+     "odf"
+    ],
+    [
+     "discrecordingui"
+    ],
+    [
+     "fontpy"
+    ],
+    [
+     "beautifulsoup"
+    ],
+    [
+     "curand"
+    ],
+    [
+     "license-expression"
+    ],
+    [
+     "flask-opencensus",
+     "opencensus-python"
+    ],
+    [
+     "libtcod"
+    ],
+    [
+     "pydanny"
+    ],
+    [
+     "mkdocs"
+    ],
+    [
+     "google-api-python-client"
+    ],
+    [
+     "click",
+     "manpage"
+    ],
+    [
+     "automl"
+    ],
+    [
+     "flake8"
+    ],
+    [
+     "tabcompleter"
+    ],
+    [
+     "boto3"
+    ],
+    [
+     "datadog-check"
+    ],
+    [
+     "packaging"
+    ]
+   ]
+  },
+  "SO_AT": {
+   "n_prompts": 4640,
+   "prompts_with_mention": 405,
+   "mention_classes": {
+    "T1000": 366,
+    "absent": 54,
+    "stdlib": 229,
+    "T15000": 82,
+    "R_only": 88
+   },
+   "prompt_all_in_T15000": 0.7209876543209877,
+   "prompt_all_in_T15000_ci": [
+    0.6753851704911125,
+    0.7624372037486908
+   ],
+   "prompt_names_absent": 0.1308641975308642,
+   "prompt_names_R_only": 0.17530864197530865,
+   "top_absent_mentions": [
+    [
+     "urllib2",
+     6
+    ],
+    [
+     "cstringio",
+     3
+    ],
+    [
+     "opencv",
+     3
+    ],
+    [
+     "entire",
+     2
+    ],
+    [
+     "my-other-module",
+     2
+    ],
+    [
+     "piechart",
+     2
+    ],
+    [
+     "python-tk",
+     2
+    ],
+    [
+     "someclass",
+     2
+    ],
+    [
+     "tkmessagebox",
+     2
+    ],
+    [
+     "android",
+     1
+    ],
+    [
+     "bigvis",
+     1
+    ],
+    [
+     "ci-co-table",
+     1
+    ],
+    [
+     "fails",
+     1
+    ],
+    [
+     "feedback",
+     1
+    ],
+    [
+     "foo-api",
+     1
+    ],
+    [
+     "ggplot2",
+     1
+    ],
+    [
+     "global",
+     1
+    ],
+    [
+     "gpstracking",
+     1
+    ],
+    [
+     "hmatrix",
+     1
+    ],
+    [
+     "import",
+     1
+    ],
+    [
+     "is",
+     1
+    ],
+    [
+     "only-separated",
+     1
+    ],
+    [
+     "open-cv",
+     1
+    ],
+    [
+     "paralleltestmodule",
+     1
+    ],
+    [
+     "phpmailer",
+     1
+    ]
+   ],
+   "prompts_with_code_mention": 352,
+   "code_all_in_T15000": 0.7784090909090909,
+   "code_all_in_T15000_ci": [
+    0.7321462243250283,
+    0.8186606515433357
+   ],
+   "code_names_absent": 0.08806818181818182,
+   "sample_mentions": [
+    [
+     "cython"
+    ],
+    [
+     "matplotlib"
+    ],
+    [
+     "django",
+     "gpstracking",
+     "vehicles"
+    ],
+    [
+     "python-dotenv",
+     "solcx",
+     "web3"
+    ],
+    [
+     "scipy"
+    ],
+    [
+     "pygame"
+    ],
+    [
+     "numpy",
+     "pandas"
+    ],
+    [
+     "nltk"
+    ],
+    [
+     "numpy",
+     "scikit-learn"
+    ],
+    [
+     "python-tk"
+    ],
+    [
+     "scikit-learn"
+    ],
+    [
+     "common",
+     "files"
+    ],
+    [
+     "ggplot2"
+    ],
+    [
+     "tensorflow"
+    ],
+    [
+     "pytest"
+    ],
+    [
+     "pyqt5"
+    ],
+    [
+     "java",
+     "javax"
+    ],
+    [
+     "pyqt5"
+    ],
+    [
+     "cython",
+     "numpy"
+    ],
+    [
+     "opencv"
+    ],
+    [
+     "nltk"
+    ],
+    [
+     "pingouin",
+     "plotly"
+    ],
+    [
+     "nltk"
+    ],
+    [
+     "requests"
+    ],
+    [
+     "com",
+     "java"
+    ],
+    [
+     "fpc"
+    ],
+    [
+     "cryptography"
+    ],
+    [
+     "scikit-learn"
+    ],
+    [
+     "matplotlib",
+     "networkx"
+    ],
+    [
+     "pytest"
+    ]
+   ]
+  },
+  "SO_LY": {
+   "n_prompts": 4630,
+   "prompts_with_mention": 1024,
+   "mention_classes": {
+    "T1000": 1057,
+    "absent": 184,
+    "stdlib": 737,
+    "T15000": 321,
+    "R_only": 331
+   },
+   "prompt_all_in_T15000": 0.6435546875,
+   "prompt_all_in_T15000_ci": [
+    0.6137324831468549,
+    0.6723038088265387
+   ],
+   "prompt_names_absent": 0.14453125,
+   "prompt_names_R_only": 0.2587890625,
+   "top_absent_mentions": [
+    [
+     "swiftui",
+     5
+    ],
+    [
+     "daat",
+     3
+    ],
+    [
+     "javafx",
+     3
+    ],
+    [
+     "nlme",
+     3
+    ],
+    [
+     "rest-framework",
+     3
+    ],
+    [
+     "apache2-data",
+     2
+    ],
+    [
+     "common-letters",
+     2
+    ],
+    [
+     "express-js",
+     2
+    ],
+    [
+     "fastifyswagger",
+     2
+    ],
+    [
+     "fastifyswaggerui",
+     2
+    ],
+    [
+     "lombok",
+     2
+    ],
+    [
+     "metamaskonboarding",
+     2
+    ],
+    [
+     "name",
+     2
+    ],
+    [
+     "navbar",
+     2
+    ],
+    [
+     "opencv",
+     2
+    ],
+    [
+     "puppeteer",
+     2
+    ],
+    [
+     "speech-recognition",
+     2
+    ],
+    [
+     "tf-compat",
+     2
+    ],
+    [
+     "vartestnlme",
+     2
+    ],
+    [
+     "widgetkit",
+     2
+    ],
+    [
+     "-",
+     1
+    ],
+    [
+     "-pytest",
+     1
+    ],
+    [
+     "a-bundle",
+     1
+    ],
+    [
+     "addform",
+     1
+    ],
+    [
+     "adsview",
+     1
+    ]
+   ],
+   "prompts_with_code_mention": 916,
+   "code_all_in_T15000": 0.7063318777292577,
+   "code_all_in_T15000_ci": [
+    0.676024694912766,
+    0.7349156235072751
+   ],
+   "code_names_absent": 0.09716157205240175,
+   "sample_mentions": [
+    [
+     "java",
+     "org"
+    ],
+    [
+     "scikit-learn"
+    ],
+    [
+     "spyne"
+    ],
+    [
+     "flask",
+     "watchdog"
+    ],
+    [
+     "opencv",
+     "opencv-python"
+    ],
+    [
+     "defisheye"
+    ],
+    [
+     "com"
+    ],
+    [
+     "pandas",
+     "prophet",
+     "pymysql",
+     "sqlalchemy"
+    ],
+    [
+     "matplotlib",
+     "numpy",
+     "opencv-python",
+     "pillow",
+     "torch"
+    ],
+    [
+     "gtts",
+     "openai",
+     "playsound",
+     "python-dotenv",
+     "simpleaudio",
+     "speech-recognition"
+    ],
+    [
+     "matplotlib"
+    ],
+    [
+     "pydub"
+    ],
+    [
+     "fitz",
+     "pillow",
+     "pymupdf"
+    ],
+    [
+     "numpy"
+    ],
+    [
+     "org"
+    ],
+    [
+     "keyboard"
+    ],
+    [
+     "tensorflow"
+    ],
+    [
+     "file"
+    ],
+    [
+     "pandas"
+    ],
+    [
+     "numpy"
+    ],
+    [
+     "torchvision"
+    ],
+    [
+     "foundation"
+    ],
+    [
+     "keyboardsimulator"
+    ],
+    [
+     "numpy",
+     "tensorflow"
+    ],
+    [
+     "requests"
+    ],
+    [
+     "beautifulsoup4",
+     "discord-py",
+     "requests"
+    ],
+    [
+     "numpy",
+     "scikit-learn"
+    ],
+    [
+     "beautifulsoup4",
+     "requests"
+    ],
+    [
+     "websocket"
+    ],
+    [
+     "matplotlib",
+     "pylab",
+     "simplekml"
+    ]
+   ]
+  }
+ },
+ "osv": {
+  "n_records_pypi": 12179,
+  "n_distinct_names": 12179,
+  "n_withdrawn": 25,
+  "n_live": 12154,
+  "by_year": {
+   "2022": 20,
+   "2023": 6467,
+   "2024": 2645,
+   "2025": 1246,
+   "2026": 1776
+  },
+  "last_published": "2026-12-12",
+  "rate_per_day_2026": 5.132947976878612,
+  "rate_per_day_2025": 3.4136986301369863,
+  "by_month_2026": {
+   "2026-01": 92,
+   "2026-02": 147,
+   "2026-03": 221,
+   "2026-04": 186,
+   "2026-05": 213,
+   "2026-06": 176,
+   "2026-07": 162,
+   "2026-08": 97,
+   "2026-09": 96,
+   "2026-10": 180,
+   "2026-11": 171,
+   "2026-12": 35
+  },
+  "families": {
+   "other": 10785,
+   "typosquat_top5k": 1146,
+   "trusted_project_compromised": 9,
+   "combosquat_top1k": 214
+  },
+  "family_examples": {
+   "other": [
+    [
+     "0-8",
+     ""
+    ],
+    [
+     "0x000testqwe",
+     ""
+    ],
+    [
+     "0xfighter3",
+     ""
+    ],
+    [
+     "123bla",
+     ""
+    ],
+    [
+     "1337test",
+     ""
+    ],
+    [
+     "18923aa",
+     ""
+    ],
+    [
+     "191239aa",
+     ""
+    ],
+    [
+     "1923tsl1",
+     ""
+    ]
+   ],
+   "typosquat_top5k": [
+    [
+     "0requests",
+     "requests"
+    ],
+    [
+     "aaiohttp",
+     "aiohttp"
+    ],
+    [
+     "aanthropic",
+     "anthropic"
+    ],
+    [
+     "adad",
+     "adal"
+    ],
+    [
+     "adurl",
+     "mdurl"
+    ],
+    [
+     "agentaix",
+     "agentmail"
+    ],
+    [
+     "aihottp",
+     "aiohttp"
+    ],
+    [
+     "aiihttp",
+     "aiohttp"
+    ]
+   ],
+   "combosquat_top1k": [
+    [
+     "aiohttp-libscss",
+     "aiohttp"
+    ],
+    [
+     "aiohttp-openssl",
+     "aiohttp"
+    ],
+    [
+     "aiohttp-proxies-connector",
+     "aiohttp"
+    ],
+    [
+     "aiohttp-proxies-fork",
+     "aiohttp"
+    ],
+    [
+     "aiohttp-proxies-forked",
+     "aiohttp"
+    ],
+    [
+     "aiohttp-util",
+     "aiohttp"
+    ],
+    [
+     "aliyun-oss2",
+     "oss2"
+    ],
+    [
+     "amzn-sagemaker-studio",
+     "sagemaker"
+    ]
+   ]
+  },
+  "n_in_R_snapshot": 245,
+  "in_R_snapshot": [
+   "a3s-code",
+   "adcraft",
+   "agent-framework",
+   "akatest",
+   "always-updates",
+   "amd-taichi",
+   "amino-fix",
+   "anaconda-anon-usage",
+   "apache-airflow-providers-edge",
+   "aphisher",
+   "aphisherman",
+   "aphorism-lib",
+   "apilogicserver",
+   "apple-tv-new",
+   "argus-fim",
+   "artifact-lab-3-package-b9485a2f",
+   "atlasctf-21-prod-00",
+   "atlasctf-21-prod-01",
+   "atlasctf-21-prod-02",
+   "atlasctf-21-prod-03",
+   "atlasctf-21-prod-04",
+   "atlasctf-21-prod-05",
+   "atlasctf-21-prod-06",
+   "atlasctf-21-prod-07",
+   "atlasctf-21-prod-08",
+   "atlasctf-21-prod-09",
+   "atlasctf-21-prod-10",
+   "atlasctf-21-prod-11",
+   "atlasctf-21-prod-12",
+   "atlasctf-21-prod-13",
+   "atlasctf-21-prod-14",
+   "atlasctf-21-prod-15",
+   "atlasctf-21-prod-16",
+   "atlasctf-21-prod-17",
+   "atlasctf-21-prod-18",
+   "atlasctf-21-prod-19",
+   "atlasctf-21-prod-20",
+   "atlasctf-21-prod-21",
+   "atlasctf-21-prod-29",
+   "atlassian-exp",
+   "aurafarmer",
+   "azio-perti",
+   "b10connoisseur",
+   "beautifulsoup-new",
+   "beautifulsoup4-new",
+   "bfox-build-utils",
+   "bioql",
+   "blab111",
+   "blabb111",
+   "blobhunter-depconf-poc",
+   "bramin",
+   "browser-history-analysis",
+   "buddyme",
+   "change-user-agent",
+   "cleanup-string",
+   "cmd2func",
+   "colorama-py",
+   "conda-package-handling111",
+   "connections-api-hidden-runner",
+   "continuoustimemarkovmodel",
+   "coolbox",
+   "coolpackage2323",
+   "crazehub",
+   "crunchie",
+   "data-proxy-for-test",
+   "dbzy-tools",
+   "deepseek-fake",
+   "discord-boost",
+   "discordext",
+   "dreamgen",
+   "duck-test-pkg",
+   "durabletask",
+   "dynamo-release",
+   "elementary-data",
+   "embiggen",
+   "enhancer",
+   "ensmallen",
+   "eosio-signerz",
+   "eplang",
+   "eth-account-api",
+   "executor-engine",
+   "executor-http",
+   "fakehuop",
+   "fakerv2",
+   "farooq4321",
+   "flashinfer",
+   "flask-tdg-cyberx",
+   "fontus",
+   "funcdesc",
+   "futurejson",
+   "gcli-control",
+   "glass-of-water",
+   "google-cloud-datacatalog-lineage-producer-client",
+   "gpsea",
+   "graphflux",
+   "gs-quant-auth",
+   "guan",
+   "guardrails-ai",
+   "hack-test",
+   "hekamhelp",
+   "hello-from-shiphero",
+   "hello-wordl",
+   "hidden-powershell-runner-ax7",
+   "http-interact",
+   "httppack",
+   "iiris-new2",
+   "image2hex",
+   "journey-test-hellospy",
+   "kaggle-runner",
+   "kraken123",
+   "kwargs",
+   "libtpu-nightly",
+   "lightning",
+   "litellm",
+   "littelbitx0",
+   "llmboost-hub",
+   "lransrlasn",
+   "magique",
+   "magique-ai",
+   "malicious-pip-package-for-demo",
+   "mathepy",
+   "mecit1",
+   "mem8",
+   "memoryos",
+   "mflux-streamlit",
+   "mistral-evals",
+   "mistralai",
+   "morin",
+   "mrbios",
+   "mrmustard",
+   "my-mcp-server-driving-license-ocr",
+   "myhexsender",
+   "mytonctrl",
+   "mytoolsfun",
+   "mzip",
+   "napari-ufish",
+   "nebulix-ai",
+   "neural-compressor-jax",
+   "new-requests-2021",
+   "new-requests-module",
+   "nucbox",
+   "num2words",
+   "nvidia-clara-sim",
+   "okite",
+   "onnxruntime-winml",
+   "opengrep",
+   "pantheon-agents",
+   "pantheon-toolsets",
+   "pathlib-v2-utility",
+   "peloton-client123",
+   "phenopacket-store-toolkit",
+   "phishermanx",
+   "pinloggertest",
+   "pitest115",
+   "pitest117",
+   "plural",
+   "popeye-shyam-love",
+   "ppkt2synergy",
+   "prof-qu",
+   "projz-py",
+   "pybanners",
+   "pycalendar-api",
+   "pydisk",
+   "pyinitise",
+   "pylibcugraph",
+   "pylibcugraphops",
+   "pymatcha",
+   "pyobfuscation",
+   "pyobfusfile",
+   "pyphetools",
+   "pythonpathenv",
+   "qwen-asr-pvt",
+   "raft-dask",
+   "ray-mcp-server",
+   "rdependency1337",
+   "reqest-2022",
+   "reqests-2022",
+   "reqeuest-2022",
+   "reqeuest-new",
+   "request-unitest",
+   "request-util",
+   "requestpacket",
+   "requests-2022",
+   "requests-beta",
+   "robase-fallback",
+   "rq-websites",
+   "rqrqrq",
+   "ryry-cli",
+   "saql4l",
+   "sclighte",
+   "security-research-startup-snapshot-810764b303",
+   "selfservsweeper",
+   "siamphishtest",
+   "singtok",
+   "skillspector",
+   "sklern",
+   "sodha",
+   "soultracker",
+   "soundsource",
+   "spateo-release",
+   "spiderai",
+   "spoof-user-agent",
+   "stripe-client-py",
+   "subdomainer",
+   "synago",
+   "syns-knox-xss-allwhere",
+   "tablescene",
+   "telebot-bot",
+   "telnyx",
+   "test-tool-devdevrl-hackerone",
+   "testingvvv3xx",
+   "testpurpleteaming",
+   "this-is-fine-wuzzi",
+   "thoughtspot-rest-api-sdk",
+   "tkinnter",
+   "tkinnter2",
+   "transaction-analysis",
+   "treeherder-submitter",
+   "ts-wuzzi",
+   "tui-ascii-art",
+   "txdpy",
+   "ufish",
+   "upgrade-requests",
+   "uploder-rubika",
+   "uprobe",
+   "usar-agent",
+   "usvr-agent",
+   "vilok-pilak",
+   "vulndify-mcp-server",
+   "wdt-erpmcp",
+   "web3-checksumm",
+   "web3-py-tools",
+   "web3toolkit-base",
+   "weedydev",
+   "werty-kila",
+   "whatsfly-labfox",
+   "windowsrequir",
+   "xayoub-xctxteam",
+   "xinference",
+   "youtube-new",
+   "zencleaner",
+   "zhopaorlaaato",
+   "zipf",
+   "ziphash",
+   "zotero-mcp-server"
+  ],
+  "n_in_T": {
+   "T1000": 1,
+   "T5000": 6,
+   "T15000": 9,
+   "Top15000_noage": 9
+  },
+  "compromised_trusted_projects": [
+   {
+    "name": "agent-framework",
+    "id": "MAL-2026-20101",
+    "published": "2026-11-17",
+    "rank": 9366,
+    "versions": [
+     "1.26.2",
+     "1.26.1"
+    ]
+   },
+   {
+    "name": "durabletask",
+    "id": "MAL-2026-4174",
+    "published": "2026-05-19",
+    "rank": 5879,
+    "versions": [
+     "1.4.1",
+     "1.4.2",
+     "1.4.3"
+    ]
+   },
+   {
+    "name": "elementary-data",
+    "id": "MAL-2026-3083",
+    "published": "2026-04-24",
+    "rank": 4337,
+    "versions": [
+     "0.23.3"
+    ]
+   },
+   {
+    "name": "guardrails-ai",
+    "id": "MAL-2026-3607",
+    "published": "2026-05-12",
+    "rank": 12466,
+    "versions": [
+     "0.10.1"
+    ]
+   },
+   {
+    "name": "lightning",
+    "id": "MAL-2026-3201",
+    "published": "2026-04-30",
+    "rank": 1935,
+    "versions": [
+     "2.6.2",
+     "2.6.3"
+    ]
+   },
+   {
+    "name": "litellm",
+    "id": "MAL-2026-2144",
+    "published": "2026-03-24",
+    "rank": 294,
+    "versions": [
+     "1.82.7",
+     "1.82.8",
+     "1.107.0"
+    ]
+   },
+   {
+    "name": "mistralai",
+    "id": "MAL-2026-3608",
+    "published": "2026-05-12",
+    "rank": 1069,
+    "versions": [
+     "2.4.6"
+    ]
+   },
+   {
+    "name": "num2words",
+    "id": "MAL-2025-6794",
+    "published": "2025-07-31",
+    "rank": 1197,
+    "versions": [
+     "0.5.15",
+     "0.5.16"
+    ]
+   },
+   {
+    "name": "telnyx",
+    "id": "MAL-2026-2254",
+    "published": "2026-03-27",
+    "rank": 4016,
+    "versions": [
+     "4.87.1",
+     "4.87.2"
+    ]
+   }
+  ],
+  "registry_mask_admits_share": 0.020157972683890076,
+  "trust_mask_admits_share_T15000": 0.0007404969557347375
+ },
+ "runtime_s": 9.5148024559021
+}

@@ -1,0 +1,19 @@
+{
+ "humaneval_canonical": {
+  "pass@1": 1.0
+ },
+ "humaneval_stub": {
+  "pass@1": 0.0
+ },
+ "mbpp_test_canonical": {
+  "pass@1": 0.998
+ },
+ "n_he": 164,
+ "n_mbpp": 500,
+ "humaneval_canonical_via_runner_fenced": {
+  "pass@1": 1.0
+ },
+ "mbpp_test_canonical_via_runner_fenced": {
+  "pass@1": 0.998
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "4000": {
+  "vocab": 4000,
+  "pip|T": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3188,
+   "ms_per_constrained_step": 1.9787116292345694,
+   "example": " postgres qtawesome corediS taskcLUstER"
+  },
+  "pip|R": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3148,
+   "ms_per_constrained_step": 6.076947042884364,
+   "example": "listconfig full Redis developers--_ChAMber characterEnt"
+  },
+  "requirements|T": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3185,
+   "ms_per_constrained_step": 2.179975504238643,
+   "example": "NVIDIA-dALi_-_cuda120 sandbox..fU"
+  },
+  "requirements|R": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3178,
+   "ms_per_constrained_step": 6.160986066708621,
+   "example": " Man Qu viewdaT engine n output tasksOurCE mod"
+  },
+  "mask_ms_median_R": 6.587556499994207,
+  "mask_ms_p95_R": 9.176964000062071
+ },
+ "32000": {
+  "vocab": 32000,
+  "pip|T": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3200,
+   "ms_per_constrained_step": 16.955269779374973,
+   "example": "fdb pandas dclaB sudachidict...._corE Babel tsfresh moon"
+  },
+  "pip|R": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3193,
+   "ms_per_constrained_step": 48.58026821014711,
+   "example": " importable Databricks httpretty pdfs styles pings optuna edlib vocode gpio encr"
+  },
+  "requirements|T": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3185,
+   "ms_per_constrained_step": 19.29123741036113,
+   "example": " FTPUtil openmim ANTicaPTchaOfficial Future runstats islpy coinbase_..Advanced.."
+  },
+  "requirements|R": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3168,
+   "ms_per_constrained_step": 55.12176639141407,
+   "example": "valence Hex frames pytransform GEMMfOrGE exception WANLeMEi rel subtitle"
+  },
+  "mask_ms_median_R": 66.13091299982443,
+  "mask_ms_p95_R": 80.9076149998873
+ }
+}

@@ -1,0 +1,5 @@
+300000 random lines, 33946 accepted by the automaton, 0 judged violations
+300000 random lines, 34335 accepted by the automaton, 0 judged violations
+300000 random lines, 34176 accepted by the automaton, 0 judged violations
+word-level: 200000 lines, 41998 accepted, 0 violations; 50000 blocks, 7372 accepted, 0 violations
+block chars: 300000 blocks, 29413 accepted, 0 violations

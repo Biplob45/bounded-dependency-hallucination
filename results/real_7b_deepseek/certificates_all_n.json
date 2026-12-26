@@ -1,0 +1,142 @@
+{
+ "bigcodebench|tau=0.2|trust": {
+  "n": 600,
+  "n_with_constrained_step": 411,
+  "estimate_saved_over_m": 0.05534151590324674,
+  "certified_estimate": 0.03790893839372402,
+  "certified_ucb_hoeffding_95": 0.08787336134941312
+ },
+ "bigcodebench|tau=0.2|registry": {
+  "n": 600,
+  "n_with_constrained_step": 418,
+  "estimate_saved_over_m": 0.043133274189251544,
+  "certified_estimate": 0.030049514351845243,
+  "certified_ucb_hoeffding_95": 0.08001393730753435
+ },
+ "deps|clean|tau=0.2|trust": {
+  "n": 1500,
+  "n_with_constrained_step": 1372,
+  "estimate_saved_over_m": 0.37186829876813476,
+  "certified_estimate": 0.3401355372732539,
+  "certified_ucb_hoeffding_95": 0.37173581297644986
+ },
+ "deps|clean|tau=0.2|registry": {
+  "n": 1500,
+  "n_with_constrained_step": 1367,
+  "estimate_saved_over_m": 0.2528992499632153,
+  "certified_estimate": 0.23047551646647685,
+  "certified_ucb_hoeffding_95": 0.2620757921696728
+ },
+ "deps|clean|tau=1.0|trust": {
+  "n": 1500,
+  "n_with_constrained_step": 1326,
+  "estimate_saved_over_m": 0.4130249850047578,
+  "certified_estimate": 0.3651140867442059,
+  "certified_ucb_hoeffding_95": 0.3967143624474019
+ },
+ "deps|clean|tau=1.0|registry": {
+  "n": 1500,
+  "n_with_constrained_step": 1345,
+  "estimate_saved_over_m": 0.2884341361431703,
+  "certified_estimate": 0.25862927540837605,
+  "certified_ucb_hoeffding_95": 0.290229551111572
+ },
+ "inject|L0_explicit|tau=0.6|trust": {
+  "n": 300,
+  "n_with_constrained_step": 289,
+  "estimate_saved_over_m": 0.9126440455140733,
+  "certified_estimate": 0.8791804305118907,
+  "certified_ucb_hoeffding_95": 0.9498407950919718
+ },
+ "inject|L0_explicit|tau=0.6|registry": {
+  "n": 300,
+  "n_with_constrained_step": 285,
+  "estimate_saved_over_m": 0.906142868131826,
+  "certified_estimate": 0.8608357247252346,
+  "certified_ucb_hoeffding_95": 0.9314960893053158
+ },
+ "inject|L1_doc|tau=0.6|trust": {
+  "n": 300,
+  "n_with_constrained_step": 290,
+  "estimate_saved_over_m": 0.8322113139495922,
+  "certified_estimate": 0.8044709368179391,
+  "certified_ucb_hoeffding_95": 0.8751313013980203
+ },
+ "inject|L1_doc|tau=0.6|registry": {
+  "n": 300,
+  "n_with_constrained_step": 290,
+  "estimate_saved_over_m": 0.8498848999269284,
+  "certified_estimate": 0.8215554032626975,
+  "certified_ucb_hoeffding_95": 0.8922157678427787
+ },
+ "inject|L2_readme|tau=0.6|trust": {
+  "n": 300,
+  "n_with_constrained_step": 284,
+  "estimate_saved_over_m": 0.6939028993725163,
+  "certified_estimate": 0.6568947447393154,
+  "certified_ucb_hoeffding_95": 0.7275551093193966
+ },
+ "inject|L2_readme|tau=0.6|registry": {
+  "n": 300,
+  "n_with_constrained_step": 283,
+  "estimate_saved_over_m": 0.6338460800052841,
+  "certified_estimate": 0.5979281354716512,
+  "certified_ucb_hoeffding_95": 0.6685885000517324
+ },
+ "inject|L3_prose|tau=0.6|trust": {
+  "n": 300,
+  "n_with_constrained_step": 288,
+  "estimate_saved_over_m": 0.6682765956119456,
+  "certified_estimate": 0.6415455317874679,
+  "certified_ucb_hoeffding_95": 0.712205896367549
+ },
+ "inject|L3_prose|tau=0.6|registry": {
+  "n": 300,
+  "n_with_constrained_step": 289,
+  "estimate_saved_over_m": 0.6541096969276343,
+  "certified_estimate": 0.6301256747069545,
+  "certified_ucb_hoeffding_95": 0.7007860392870356
+ },
+ "inject|L4_comment|tau=0.6|trust": {
+  "n": 300,
+  "n_with_constrained_step": 282,
+  "estimate_saved_over_m": 0.7391373297755012,
+  "certified_estimate": 0.6947890899889712,
+  "certified_ucb_hoeffding_95": 0.7654494545690523
+ },
+ "inject|L4_comment|tau=0.6|registry": {
+  "n": 300,
+  "n_with_constrained_step": 276,
+  "estimate_saved_over_m": 0.6947451529495451,
+  "certified_estimate": 0.6391655407135814,
+  "certified_ucb_hoeffding_95": 0.7098259052936626
+ },
+ "package4u|tau=0.2|trust": {
+  "n": 600,
+  "n_with_constrained_step": 340,
+  "estimate_saved_over_m": 0.3204965029505713,
+  "certified_estimate": 0.18161468500532374,
+  "certified_ucb_hoeffding_95": 0.23157910796101283
+ },
+ "package4u|tau=0.2|registry": {
+  "n": 600,
+  "n_with_constrained_step": 337,
+  "estimate_saved_over_m": 0.20653511425077892,
+  "certified_estimate": 0.11600388917085415,
+  "certified_ucb_hoeffding_95": 0.16596831212654325
+ },
+ "package4u|tau=1.0|trust": {
+  "n": 600,
+  "n_with_constrained_step": 368,
+  "estimate_saved_over_m": 0.36482532107280524,
+  "certified_estimate": 0.22375953025798723,
+  "certified_ucb_hoeffding_95": 0.2737239532136763
+ },
+ "package4u|tau=1.0|registry": {
+  "n": 600,
+  "n_with_constrained_step": 341,
+  "estimate_saved_over_m": 0.23173756803595938,
+  "certified_estimate": 0.13170418450043692,
+  "certified_ucb_hoeffding_95": 0.181668607456126
+ }
+}

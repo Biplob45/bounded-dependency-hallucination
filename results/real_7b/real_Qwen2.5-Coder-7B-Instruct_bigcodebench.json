@@ -1,0 +1,73 @@
+{
+ "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+ "task": "bigcodebench",
+ "T": 14539,
+ "R": 964856,
+ "settings": {
+  "task": "bigcodebench",
+  "n_prompts": 200,
+  "samples": 3,
+  "taus": "0.2",
+  "max_new_tokens": 192,
+  "batch": 4
+ },
+ "runs": {
+  "bigcodebench|tau=0.2|none": {
+   "n": 600,
+   "trust_violation": 0.095,
+   "registry_violation": 0.08666666666666667,
+   "no_slot": 0.23166666666666666,
+   "truncated": 0.8733333333333333,
+   "import_absent_from_R": 0.0,
+   "import_outside_T": 0.0,
+   "gt_dependency_recall": 0.9908675799086758,
+   "seconds": 808.1677522659302,
+   "n_prompts": 200,
+   "samples": 3
+  },
+  "bigcodebench|tau=0.2|trust": {
+   "n": 600,
+   "trust_violation": 0.0,
+   "registry_violation": 0.0,
+   "no_slot": 0.255,
+   "truncated": 0.8683333333333333,
+   "import_absent_from_R": 0.0,
+   "import_outside_T": 0.0,
+   "gt_dependency_recall": 0.9788812785388128,
+   "certified_estimate": 0.11476897800603172,
+   "certified_ucb_hoeffding_95": 0.171162088229095,
+   "seconds": 1046.5691812038422,
+   "n_prompts": 200,
+   "samples": 3
+  },
+  "bigcodebench|tau=0.2|registry": {
+   "n": 600,
+   "trust_violation": 0.07833333333333334,
+   "registry_violation": 0.0,
+   "no_slot": 0.21166666666666667,
+   "truncated": 0.8566666666666667,
+   "import_absent_from_R": 0.0,
+   "import_outside_T": 0.0,
+   "gt_dependency_recall": 0.9937214611872146,
+   "certified_estimate": 0.11911653948063415,
+   "certified_ucb_hoeffding_95": 0.17457553772433723,
+   "seconds": 1140.9885737895966,
+   "n_prompts": 200,
+   "samples": 3
+  }
+ },
+ "env": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.27.1",
+  "gpus": [
+   "Tesla T4",
+   "Tesla T4"
+  ],
+  "dtype": "fp16",
+  "load_4bit": false,
+  "as_of": "2026-12-12",
+  "started_utc": "2026-12-18T10:39:11.786104+00:00"
+ },
+ "mask_fix": "2026-12-19"
+}

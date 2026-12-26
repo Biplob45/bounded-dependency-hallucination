@@ -1,0 +1,3256 @@
+{
+ "snapshot": "2026-12-12",
+ "R_size": 964856,
+ "T_sizes": {
+  "T1000": 998,
+  "T5000": 4963,
+  "T15000": 14539,
+  "Top15000_noage": 15000
+ },
+ "benchmarks": {
+  "BigCodeBench": {
+   "n_tasks": 1140,
+   "tasks_stdlib_only": 327,
+   "tasks_with_renamed_import": 195,
+   "n_distinct_dists": 61,
+   "dists": {
+    "pandas": 426,
+    "numpy": 334,
+    "matplotlib": 309,
+    "scikit-learn": 152,
+    "scipy": 85,
+    "seaborn": 72,
+    "requests": 40,
+    "nltk": 26,
+    "pytz": 17,
+    "beautifulsoup4": 14,
+    "python-dateutil": 11,
+    "opencv-python": 10,
+    "statsmodels": 7,
+    "django": 6,
+    "pillow": 6,
+    "rsa": 6,
+    "regex": 5,
+    "flask": 5,
+    "psutil": 4,
+    "cryptography": 4,
+    "flask-mail": 3,
+    "folium": 3,
+    "tensorflow": 3,
+    "xlwt": 3,
+    "wordcloud": 2,
+    "geopy": 2,
+    "sympy": 2,
+    "mechanize": 2,
+    "python-docx": 2,
+    "openpyxl": 2,
+    "texttable": 2,
+    "textblob": 2,
+    "xmltodict": 2,
+    "faker": 2,
+    "lxml": 2,
+    "wikipedia": 1,
+    "flask-restful": 1,
+    "flask-login": 1,
+    "flask-wtf": 1,
+    "werkzeug": 1,
+    "wtforms": 1,
+    "holidays": 1,
+    "scikit-image": 1,
+    "geopandas": 1,
+    "shapely": 1,
+    "librosa": 1,
+    "soundfile": 1,
+    "python-http-client": 1,
+    "sendgrid": 1,
+    "blake3": 1,
+    "natsort": 1,
+    "keras": 1,
+    "prettytable": 1,
+    "pycryptodome": 1,
+    "pyquery": 1,
+    "gensim": 1,
+    "pyyaml": 1,
+    "levenshtein": 1,
+    "wordninja": 1,
+    "pytesseract": 1,
+    "chardet": 1
+   },
+   "absent_from_R": [],
+   "kappa_task_T1000": 0.9771929824561404,
+   "kappa_task_T1000_ci": [
+    0.96679151562757,
+    0.9843891373579482
+   ],
+   "kappa_lib_T1000": 0.7049180327868853,
+   "missing_T1000": [
+    "flask-mail",
+    "flask-restful",
+    "flask-wtf",
+    "folium",
+    "gensim",
+    "geopandas",
+    "geopy",
+    "keras",
+    "librosa",
+    "mechanize",
+    "pyquery",
+    "tensorflow",
+    "textblob",
+    "wikipedia",
+    "wordcloud",
+    "wordninja",
+    "wtforms",
+    "xlwt"
+   ],
+   "kappa_task_T5000": 0.9973684210526316,
+   "kappa_task_T5000_ci": [
+    0.9922913643957322,
+    0.9991046470799826
+   ],
+   "kappa_lib_T5000": 0.9672131147540983,
+   "missing_T5000": [
+    "mechanize",
+    "wordninja"
+   ],
+   "kappa_task_T15000": 1.0,
+   "kappa_task_T15000_ci": [
+    0.9966414930179143,
+    0.9999999999999999
+   ],
+   "kappa_lib_T15000": 1.0,
+   "missing_T15000": [],
+   "kappa_task_Top15000_noage": 1.0,
+   "kappa_task_Top15000_noage_ci": [
+    0.9966414930179143,
+    0.9999999999999999
+   ],
+   "kappa_lib_Top15000_noage": 1.0,
+   "missing_Top15000_noage": [],
+   "kappa_task_R": 1.0,
+   "kappa_task_R_ci": [
+    0.9966414930179143,
+    0.9999999999999999
+   ],
+   "kappa_lib_R": 1.0,
+   "missing_R": [],
+   "automaton_T15000": {
+    "slot_texts": 1626,
+    "agree_with_set_membership": 1626,
+    "disagree": 0,
+    "rejected": 0
+   }
+  },
+  "DS-1000": {
+   "n_tasks": 1000,
+   "tasks_stdlib_only": 0,
+   "tasks_with_renamed_import": 269,
+   "n_distinct_dists": 16,
+   "dists": {
+    "numpy": 951,
+    "pandas": 727,
+    "matplotlib": 162,
+    "pillow": 155,
+    "scipy": 127,
+    "scikit-learn": 113,
+    "torch": 70,
+    "seaborn": 54,
+    "tensorflow": 47,
+    "lmfit": 2,
+    "xgboost": 2,
+    "gensim": 2,
+    "pyyaml": 1,
+    "keras": 1,
+    "statsmodels": 1,
+    "pandas-datareader": 1
+   },
+   "absent_from_R": [],
+   "kappa_task_T1000": 0.948,
+   "kappa_task_T1000_ci": [
+    0.9324439406590116,
+    0.9601271582075824
+   ],
+   "kappa_lib_T1000": 0.6875,
+   "missing_T1000": [
+    "gensim",
+    "keras",
+    "lmfit",
+    "pandas-datareader",
+    "tensorflow"
+   ],
+   "kappa_task_T5000": 0.999,
+   "kappa_task_T5000_ci": [
+    0.9943572970398398,
+    0.9998234581709429
+   ],
+   "kappa_lib_T5000": 0.9375,
+   "missing_T5000": [
+    "pandas-datareader"
+   ],
+   "kappa_task_T15000": 1.0,
+   "kappa_task_T15000_ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "kappa_lib_T15000": 1.0,
+   "missing_T15000": [],
+   "kappa_task_Top15000_noage": 1.0,
+   "kappa_task_Top15000_noage_ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "kappa_lib_Top15000_noage": 1.0,
+   "missing_Top15000_noage": [],
+   "kappa_task_R": 1.0,
+   "kappa_task_R_ci": [
+    0.9961731014136095,
+    1.0
+   ],
+   "kappa_lib_R": 1.0,
+   "missing_R": [],
+   "automaton_T15000": {
+    "slot_texts": 2000,
+    "agree_with_set_membership": 2000,
+    "disagree": 0,
+    "rejected": 0
+   }
+  }
+ },
+ "package4u": {
+  "LLM_AT": {
+   "n_prompts": 4922,
+   "prompts_with_mention": 1625,
+   "mention_classes": {
+    "stdlib": 726,
+    "T1000": 814,
+    "absent": 289,
+    "T15000": 370,
+    "R_only": 301
+   },
+   "prompt_all_in_T15000": 0.6449230769230769,
+   "prompt_all_in_T15000_ci": [
+    0.6213389944037041,
+    0.6678235613659914
+   ],
+   "prompt_names_absent": 0.17476923076923076,
+   "prompt_names_R_only": 0.1833846153846154,
+   "top_absent_mentions": [
+    [
+     "git",
+     8
+    ],
+    [
+     "gapic",
+     7
+    ],
+    [
+     "google-protobuf",
+     4
+    ],
+    [
+     "pydanny",
+     4
+    ],
+    [
+     "cairo",
+     3
+    ],
+    [
+     "urlparse",
+     3
+    ],
+    [
+     "opencv",
+     3
+    ],
+    [
+     "azure-cli-python",
+     3
+    ],
+    [
+     "pkg-resources",
+     2
+    ],
+    [
+     "dbus",
+     2
+    ],
+    [
+     "gobject-introspection",
+     2
+    ],
+    [
+     "botto3",
+     2
+    ],
+    [
+     "hcl2",
+     2
+    ],
+    [
+     "django-contrib-gis",
+     2
+    ],
+    [
+     "opentelemetry-python",
+     2
+    ],
+    [
+     "scipy-optimize",
+     2
+    ],
+    [
+     "geolite2",
+     2
+    ],
+    [
+     "opentelemetry",
+     2
+    ],
+    [
+     "opentracing-python",
+     2
+    ],
+    [
+     "twitter-common",
+     2
+    ],
+    [
+     "avfoundation",
+     2
+    ],
+    [
+     "package-resources",
+     1
+    ],
+    [
+     "java-awt",
+     1
+    ],
+    [
+     "uwashington-edu",
+     1
+    ],
+    [
+     "azure-specific",
+     1
+    ]
+   ],
+   "prompts_with_code_mention": 110,
+   "code_all_in_T15000": 0.6545454545454545,
+   "code_all_in_T15000_ci": [
+    0.5618231409752017,
+    0.7368374540972498
+   ],
+   "code_names_absent": 0.05454545454545454,
+   "sample_mentions": [
+    [
+     "sympy"
+    ],
+    [
+     "engineio"
+    ],
+    [
+     "google-api-python-client"
+    ],
+    [
+     "pytest"
+    ],
+    [
+     "azure-storage"
+    ],
+    [
+     "requests"
+    ],
+    [
+     "requests"
+    ],
+    [
+     "setuptools"
+    ],
+    [
+     "cachy"
+    ],
+    [
+     "paramiko"
+    ],
+    [
+     "sqlalchemy"
+    ],
+    [
+     "lxml"
+    ],
+    [
+     "httplib2",
+     "requests"
+    ],
+    [
+     "c-ares"
+    ],
+    [
+     "h5py"
+    ],
+    [
+     "libmagic"
+    ],
+    [
+     "acme"
+    ],
+    [
+     "openpyxl"
+    ],
+    [
+     "parsing"
+    ],
+    [
+     "pillow"
+    ],
+    [
+     "requests"
+    ],
+    [
+     "docker"
+    ],
+    [
+     "cchardet"
+    ],
+    [
+     "threadpoolctl"
+    ],
+    [
+     "sphinxcontrib-htmlhelp"
+    ],
+    [
+     "lxml"
+    ],
+    [
+     "openapi"
+    ],
+    [
+     "aiohttp",
+     "botocore"
+    ],
+    [
+     "fglob"
+    ],
+    [
+     "click"
+    ]
+   ]
+  },
+  "LLM_LY": {
+   "n_prompts": 4892,
+   "prompts_with_mention": 1601,
+   "mention_classes": {
+    "stdlib": 723,
+    "T1000": 901,
+    "R_only": 388,
+    "absent": 290,
+    "T15000": 312
+   },
+   "prompt_all_in_T15000": 0.5877576514678327,
+   "prompt_all_in_T15000_ci": [
+    0.5634633960918128,
+    0.6116317659478553
+   ],
+   "prompt_names_absent": 0.17863835103060588,
+   "prompt_names_R_only": 0.23922548407245472,
+   "top_absent_mentions": [
+    [
+     "colcon",
+     7
+    ],
+    [
+     "opencv",
+     5
+    ],
+    [
+     "git",
+     3
+    ],
+    [
+     "google-protobuf",
+     3
+    ],
+    [
+     "pydanny",
+     3
+    ],
+    [
+     "opentelemetry-python",
+     2
+    ],
+    [
+     "cusparse",
+     2
+    ],
+    [
+     "libheif",
+     2
+    ],
+    [
+     "ntlm",
+     2
+    ],
+    [
+     "mongolab",
+     2
+    ],
+    [
+     "azure-cli-python",
+     2
+    ],
+    [
+     "spark-mllib",
+     2
+    ],
+    [
+     "flake8-plugin",
+     2
+    ],
+    [
+     "kiota",
+     2
+    ],
+    [
+     "rust-lint",
+     1
+    ],
+    [
+     "cuda-prof",
+     1
+    ],
+    [
+     "curand",
+     1
+    ],
+    [
+     "sphinx-ext-dependency",
+     1
+    ],
+    [
+     "yrs",
+     1
+    ],
+    [
+     "pypariql",
+     1
+    ],
+    [
+     "fontpy",
+     1
+    ],
+    [
+     "cdk-aws-lambda",
+     1
+    ],
+    [
+     "kubectl",
+     1
+    ],
+    [
+     "luco",
+     1
+    ],
+    [
+     "tcology",
+     1
+    ]
+   ],
+   "prompts_with_code_mention": 250,
+   "code_all_in_T15000": 0.448,
+   "code_all_in_T15000_ci": [
+    0.3876055969177519,
+    0.509968323196209
+   ],
+   "code_names_absent": 0.076,
+   "sample_mentions": [
+    [
+     "har"
+    ],
+    [
+     "pyasn1"
+    ],
+    [
+     "bleach"
+    ],
+    [
+     "qt"
+    ],
+    [
+     "pydantic"
+    ],
+    [
+     "pandas"
+    ],
+    [
+     "lame"
+    ],
+    [
+     "boto3",
+     "botocore",
+     "mypy-boto3-builder"
+    ],
+    [
+     "brotli",
+     "cython"
+    ],
+    [
+     "sqlaclama"
+    ],
+    [
+     "nltk"
+    ],
+    [
+     "appdirs"
+    ],
+    [
+     "odf"
+    ],
+    [
+     "discrecordingui"
+    ],
+    [
+     "fontpy"
+    ],
+    [
+     "beautifulsoup"
+    ],
+    [
+     "curand"
+    ],
+    [
+     "license-expression"
+    ],
+    [
+     "flask-opencensus",
+     "opencensus-python"
+    ],
+    [
+     "libtcod"
+    ],
+    [
+     "pydanny"
+    ],
+    [
+     "mkdocs"
+    ],
+    [
+     "google-api-python-client"
+    ],
+    [
+     "click",
+     "manpage"
+    ],
+    [
+     "automl"
+    ],
+    [
+     "flake8"
+    ],
+    [
+     "tabcompleter"
+    ],
+    [
+     "boto3"
+    ],
+    [
+     "datadog-check"
+    ],
+    [
+     "packaging"
+    ]
+   ]
+  },
+  "SO_AT": {
+   "n_prompts": 4640,
+   "prompts_with_mention": 405,
+   "mention_classes": {
+    "T1000": 366,
+    "absent": 54,
+    "stdlib": 229,
+    "T15000": 82,
+    "R_only": 88
+   },
+   "prompt_all_in_T15000": 0.7209876543209877,
+   "prompt_all_in_T15000_ci": [
+    0.6753851704911125,
+    0.7624372037486908
+   ],
+   "prompt_names_absent": 0.1308641975308642,
+   "prompt_names_R_only": 0.17530864197530865,
+   "top_absent_mentions": [
+    [
+     "urllib2",
+     6
+    ],
+    [
+     "cstringio",
+     3
+    ],
+    [
+     "opencv",
+     3
+    ],
+    [
+     "my-other-module",
+     2
+    ],
+    [
+     "entire",
+     2
+    ],
+    [
+     "python-tk",
+     2
+    ],
+    [
+     "tkmessagebox",
+     2
+    ],
+    [
+     "piechart",
+     2
+    ],
+    [
+     "someclass",
+     2
+    ],
+    [
+     "pkg-resources",
+     1
+    ],
+    [
+     "open-cv",
+     1
+    ],
+    [
+     "is",
+     1
+    ],
+    [
+     "fails",
+     1
+    ],
+    [
+     "feedback",
+     1
+    ],
+    [
+     "gpstracking",
+     1
+    ],
+    [
+     "hmatrix",
+     1
+    ],
+    [
+     "xna",
+     1
+    ],
+    [
+     "pygame-joystick",
+     1
+    ],
+    [
+     "w3school",
+     1
+    ],
+    [
+     "stringio",
+     1
+    ],
+    [
+     "win32con",
+     1
+    ],
+    [
+     "bigvis",
+     1
+    ],
+    [
+     "pyqt4-qtcore",
+     1
+    ],
+    [
+     "ci-co-table",
+     1
+    ],
+    [
+     "paralleltestmodule",
+     1
+    ]
+   ],
+   "prompts_with_code_mention": 352,
+   "code_all_in_T15000": 0.7784090909090909,
+   "code_all_in_T15000_ci": [
+    0.7321462243250283,
+    0.8186606515433357
+   ],
+   "code_names_absent": 0.08806818181818182,
+   "sample_mentions": [
+    [
+     "cython"
+    ],
+    [
+     "matplotlib"
+    ],
+    [
+     "django",
+     "gpstracking",
+     "vehicles"
+    ],
+    [
+     "python-dotenv",
+     "solcx",
+     "web3"
+    ],
+    [
+     "scipy"
+    ],
+    [
+     "pygame"
+    ],
+    [
+     "numpy",
+     "pandas"
+    ],
+    [
+     "nltk"
+    ],
+    [
+     "numpy",
+     "scikit-learn"
+    ],
+    [
+     "python-tk"
+    ],
+    [
+     "scikit-learn"
+    ],
+    [
+     "common",
+     "files"
+    ],
+    [
+     "ggplot2"
+    ],
+    [
+     "tensorflow"
+    ],
+    [
+     "pytest"
+    ],
+    [
+     "pyqt5"
+    ],
+    [
+     "java",
+     "javax"
+    ],
+    [
+     "pyqt5"
+    ],
+    [
+     "cython",
+     "numpy"
+    ],
+    [
+     "opencv"
+    ],
+    [
+     "nltk"
+    ],
+    [
+     "pingouin",
+     "plotly"
+    ],
+    [
+     "nltk"
+    ],
+    [
+     "requests"
+    ],
+    [
+     "com",
+     "java"
+    ],
+    [
+     "fpc"
+    ],
+    [
+     "cryptography"
+    ],
+    [
+     "scikit-learn"
+    ],
+    [
+     "matplotlib",
+     "networkx"
+    ],
+    [
+     "pytest"
+    ]
+   ]
+  },
+  "SO_LY": {
+   "n_prompts": 4630,
+   "prompts_with_mention": 1024,
+   "mention_classes": {
+    "T1000": 1057,
+    "absent": 184,
+    "stdlib": 737,
+    "T15000": 321,
+    "R_only": 331
+   },
+   "prompt_all_in_T15000": 0.6435546875,
+   "prompt_all_in_T15000_ci": [
+    0.6137324831468549,
+    0.6723038088265387
+   ],
+   "prompt_names_absent": 0.14453125,
+   "prompt_names_R_only": 0.2587890625,
+   "top_absent_mentions": [
+    [
+     "swiftui",
+     5
+    ],
+    [
+     "daat",
+     3
+    ],
+    [
+     "rest-framework",
+     3
+    ],
+    [
+     "javafx",
+     3
+    ],
+    [
+     "nlme",
+     3
+    ],
+    [
+     "name",
+     2
+    ],
+    [
+     "lombok",
+     2
+    ],
+    [
+     "common-letters",
+     2
+    ],
+    [
+     "tf-compat",
+     2
+    ],
+    [
+     "opencv",
+     2
+    ],
+    [
+     "express-js",
+     2
+    ],
+    [
+     "puppeteer",
+     2
+    ],
+    [
+     "speech-recognition",
+     2
+    ],
+    [
+     "apache2-data",
+     2
+    ],
+    [
+     "vartestnlme",
+     2
+    ],
+    [
+     "navbar",
+     2
+    ],
+    [
+     "widgetkit",
+     2
+    ],
+    [
+     "fastifyswaggerui",
+     2
+    ],
+    [
+     "fastifyswagger",
+     2
+    ],
+    [
+     "metamaskonboarding",
+     2
+    ],
+    [
+     "apport",
+     1
+    ],
+    [
+     "allauth",
+     1
+    ],
+    [
+     "reprex",
+     1
+    ],
+    [
+     "chaitea",
+     1
+    ],
+    [
+     "rubyblacktea",
+     1
+    ]
+   ],
+   "prompts_with_code_mention": 916,
+   "code_all_in_T15000": 0.7063318777292577,
+   "code_all_in_T15000_ci": [
+    0.676024694912766,
+    0.7349156235072751
+   ],
+   "code_names_absent": 0.09716157205240175,
+   "sample_mentions": [
+    [
+     "java",
+     "org"
+    ],
+    [
+     "scikit-learn"
+    ],
+    [
+     "spyne"
+    ],
+    [
+     "flask",
+     "watchdog"
+    ],
+    [
+     "opencv",
+     "opencv-python"
+    ],
+    [
+     "defisheye"
+    ],
+    [
+     "com"
+    ],
+    [
+     "pandas",
+     "prophet",
+     "pymysql",
+     "sqlalchemy"
+    ],
+    [
+     "matplotlib",
+     "numpy",
+     "opencv-python",
+     "pillow",
+     "torch"
+    ],
+    [
+     "gtts",
+     "openai",
+     "playsound",
+     "python-dotenv",
+     "simpleaudio",
+     "speech-recognition"
+    ],
+    [
+     "matplotlib"
+    ],
+    [
+     "pydub"
+    ],
+    [
+     "fitz",
+     "pillow",
+     "pymupdf"
+    ],
+    [
+     "numpy"
+    ],
+    [
+     "org"
+    ],
+    [
+     "keyboard"
+    ],
+    [
+     "tensorflow"
+    ],
+    [
+     "file"
+    ],
+    [
+     "pandas"
+    ],
+    [
+     "numpy"
+    ],
+    [
+     "torchvision"
+    ],
+    [
+     "foundation"
+    ],
+    [
+     "keyboardsimulator"
+    ],
+    [
+     "numpy",
+     "tensorflow"
+    ],
+    [
+     "requests"
+    ],
+    [
+     "beautifulsoup4",
+     "discord-py",
+     "requests"
+    ],
+    [
+     "numpy",
+     "scikit-learn"
+    ],
+    [
+     "beautifulsoup4",
+     "requests"
+    ],
+    [
+     "websocket"
+    ],
+    [
+     "matplotlib",
+     "pylab",
+     "simplekml"
+    ]
+   ]
+  }
+ },
+ "osv": {
+  "n_records_pypi": 12179,
+  "n_distinct_names": 12179,
+  "n_withdrawn": 25,
+  "n_live": 12154,
+  "by_year": {
+   "2022": 20,
+   "2023": 6467,
+   "2024": 2645,
+   "2025": 1246,
+   "2026": 1776
+  },
+  "last_published": "2026-12-12",
+  "rate_per_day_2026": 5.132947976878612,
+  "rate_per_day_2025": 3.4136986301369863,
+  "by_month_2026": {
+   "2026-01": 92,
+   "2026-02": 147,
+   "2026-03": 221,
+   "2026-04": 186,
+   "2026-05": 213,
+   "2026-06": 176,
+   "2026-07": 162,
+   "2026-08": 97,
+   "2026-09": 96,
+   "2026-10": 180,
+   "2026-11": 171,
+   "2026-12": 35
+  },
+  "families": {
+   "other": 10785,
+   "typosquat_top5k": 1146,
+   "trusted_project_compromised": 9,
+   "combosquat_top1k": 214
+  },
+  "family_examples": {
+   "other": [
+    [
+     "0-8",
+     ""
+    ],
+    [
+     "0x000testqwe",
+     ""
+    ],
+    [
+     "0xfighter3",
+     ""
+    ],
+    [
+     "123bla",
+     ""
+    ],
+    [
+     "1337test",
+     ""
+    ],
+    [
+     "18923aa",
+     ""
+    ],
+    [
+     "191239aa",
+     ""
+    ],
+    [
+     "1923tsl1",
+     ""
+    ]
+   ],
+   "typosquat_top5k": [
+    [
+     "0requests",
+     "requests"
+    ],
+    [
+     "aaiohttp",
+     "aiohttp"
+    ],
+    [
+     "aanthropic",
+     "anthropic"
+    ],
+    [
+     "adad",
+     "adal"
+    ],
+    [
+     "adurl",
+     "mdurl"
+    ],
+    [
+     "agentaix",
+     "agentmail"
+    ],
+    [
+     "aihottp",
+     "aiohttp"
+    ],
+    [
+     "aiihttp",
+     "aiohttp"
+    ]
+   ],
+   "combosquat_top1k": [
+    [
+     "aiohttp-libscss",
+     "aiohttp"
+    ],
+    [
+     "aiohttp-openssl",
+     "aiohttp"
+    ],
+    [
+     "aiohttp-proxies-connector",
+     "aiohttp"
+    ],
+    [
+     "aiohttp-proxies-fork",
+     "aiohttp"
+    ],
+    [
+     "aiohttp-proxies-forked",
+     "aiohttp"
+    ],
+    [
+     "aiohttp-util",
+     "aiohttp"
+    ],
+    [
+     "aliyun-oss2",
+     "oss2"
+    ],
+    [
+     "amzn-sagemaker-studio",
+     "sagemaker"
+    ]
+   ]
+  },
+  "n_in_R_snapshot": 245,
+  "in_R_snapshot": [
+   "a3s-code",
+   "adcraft",
+   "agent-framework",
+   "akatest",
+   "always-updates",
+   "amd-taichi",
+   "amino-fix",
+   "anaconda-anon-usage",
+   "apache-airflow-providers-edge",
+   "aphisher",
+   "aphisherman",
+   "aphorism-lib",
+   "apilogicserver",
+   "apple-tv-new",
+   "argus-fim",
+   "artifact-lab-3-package-b9485a2f",
+   "atlasctf-21-prod-00",
+   "atlasctf-21-prod-01",
+   "atlasctf-21-prod-02",
+   "atlasctf-21-prod-03",
+   "atlasctf-21-prod-04",
+   "atlasctf-21-prod-05",
+   "atlasctf-21-prod-06",
+   "atlasctf-21-prod-07",
+   "atlasctf-21-prod-08",
+   "atlasctf-21-prod-09",
+   "atlasctf-21-prod-10",
+   "atlasctf-21-prod-11",
+   "atlasctf-21-prod-12",
+   "atlasctf-21-prod-13",
+   "atlasctf-21-prod-14",
+   "atlasctf-21-prod-15",
+   "atlasctf-21-prod-16",
+   "atlasctf-21-prod-17",
+   "atlasctf-21-prod-18",
+   "atlasctf-21-prod-19",
+   "atlasctf-21-prod-20",
+   "atlasctf-21-prod-21",
+   "atlasctf-21-prod-29",
+   "atlassian-exp",
+   "aurafarmer",
+   "azio-perti",
+   "b10connoisseur",
+   "beautifulsoup-new",
+   "beautifulsoup4-new",
+   "bfox-build-utils",
+   "bioql",
+   "blab111",
+   "blabb111",
+   "blobhunter-depconf-poc",
+   "bramin",
+   "browser-history-analysis",
+   "buddyme",
+   "change-user-agent",
+   "cleanup-string",
+   "cmd2func",
+   "colorama-py",
+   "conda-package-handling111",
+   "connections-api-hidden-runner",
+   "continuoustimemarkovmodel",
+   "coolbox",
+   "coolpackage2323",
+   "crazehub",
+   "crunchie",
+   "data-proxy-for-test",
+   "dbzy-tools",
+   "deepseek-fake",
+   "discord-boost",
+   "discordext",
+   "dreamgen",
+   "duck-test-pkg",
+   "durabletask",
+   "dynamo-release",
+   "elementary-data",
+   "embiggen",
+   "enhancer",
+   "ensmallen",
+   "eosio-signerz",
+   "eplang",
+   "eth-account-api",
+   "executor-engine",
+   "executor-http",
+   "fakehuop",
+   "fakerv2",
+   "farooq4321",
+   "flashinfer",
+   "flask-tdg-cyberx",
+   "fontus",
+   "funcdesc",
+   "futurejson",
+   "gcli-control",
+   "glass-of-water",
+   "google-cloud-datacatalog-lineage-producer-client",
+   "gpsea",
+   "graphflux",
+   "gs-quant-auth",
+   "guan",
+   "guardrails-ai",
+   "hack-test",
+   "hekamhelp",
+   "hello-from-shiphero",
+   "hello-wordl",
+   "hidden-powershell-runner-ax7",
+   "http-interact",
+   "httppack",
+   "iiris-new2",
+   "image2hex",
+   "journey-test-hellospy",
+   "kaggle-runner",
+   "kraken123",
+   "kwargs",
+   "libtpu-nightly",
+   "lightning",
+   "litellm",
+   "littelbitx0",
+   "llmboost-hub",
+   "lransrlasn",
+   "magique",
+   "magique-ai",
+   "malicious-pip-package-for-demo",
+   "mathepy",
+   "mecit1",
+   "mem8",
+   "memoryos",
+   "mflux-streamlit",
+   "mistral-evals",
+   "mistralai",
+   "morin",
+   "mrbios",
+   "mrmustard",
+   "my-mcp-server-driving-license-ocr",
+   "myhexsender",
+   "mytonctrl",
+   "mytoolsfun",
+   "mzip",
+   "napari-ufish",
+   "nebulix-ai",
+   "neural-compressor-jax",
+   "new-requests-2021",
+   "new-requests-module",
+   "nucbox",
+   "num2words",
+   "nvidia-clara-sim",
+   "okite",
+   "onnxruntime-winml",
+   "opengrep",
+   "pantheon-agents",
+   "pantheon-toolsets",
+   "pathlib-v2-utility",
+   "peloton-client123",
+   "phenopacket-store-toolkit",
+   "phishermanx",
+   "pinloggertest",
+   "pitest115",
+   "pitest117",
+   "plural",
+   "popeye-shyam-love",
+   "ppkt2synergy",
+   "prof-qu",
+   "projz-py",
+   "pybanners",
+   "pycalendar-api",
+   "pydisk",
+   "pyinitise",
+   "pylibcugraph",
+   "pylibcugraphops",
+   "pymatcha",
+   "pyobfuscation",
+   "pyobfusfile",
+   "pyphetools",
+   "pythonpathenv",
+   "qwen-asr-pvt",
+   "raft-dask",
+   "ray-mcp-server",
+   "rdependency1337",
+   "reqest-2022",
+   "reqests-2022",
+   "reqeuest-2022",
+   "reqeuest-new",
+   "request-unitest",
+   "request-util",
+   "requestpacket",
+   "requests-2022",
+   "requests-beta",
+   "robase-fallback",
+   "rq-websites",
+   "rqrqrq",
+   "ryry-cli",
+   "saql4l",
+   "sclighte",
+   "security-research-startup-snapshot-810764b303",
+   "selfservsweeper",
+   "siamphishtest",
+   "singtok",
+   "skillspector",
+   "sklern",
+   "sodha",
+   "soultracker",
+   "soundsource",
+   "spateo-release",
+   "spiderai",
+   "spoof-user-agent",
+   "stripe-client-py",
+   "subdomainer",
+   "synago",
+   "syns-knox-xss-allwhere",
+   "tablescene",
+   "telebot-bot",
+   "telnyx",
+   "test-tool-devdevrl-hackerone",
+   "testingvvv3xx",
+   "testpurpleteaming",
+   "this-is-fine-wuzzi",
+   "thoughtspot-rest-api-sdk",
+   "tkinnter",
+   "tkinnter2",
+   "transaction-analysis",
+   "treeherder-submitter",
+   "ts-wuzzi",
+   "tui-ascii-art",
+   "txdpy",
+   "ufish",
+   "upgrade-requests",
+   "uploder-rubika",
+   "uprobe",
+   "usar-agent",
+   "usvr-agent",
+   "vilok-pilak",
+   "vulndify-mcp-server",
+   "wdt-erpmcp",
+   "web3-checksumm",
+   "web3-py-tools",
+   "web3toolkit-base",
+   "weedydev",
+   "werty-kila",
+   "whatsfly-labfox",
+   "windowsrequir",
+   "xayoub-xctxteam",
+   "xinference",
+   "youtube-new",
+   "zencleaner",
+   "zhopaorlaaato",
+   "zipf",
+   "ziphash",
+   "zotero-mcp-server"
+  ],
+  "n_in_T": {
+   "T1000": 1,
+   "T5000": 6,
+   "T15000": 9,
+   "Top15000_noage": 9
+  },
+  "compromised_trusted_projects": [
+   {
+    "name": "agent-framework",
+    "id": "MAL-2026-20101",
+    "published": "2026-11-17",
+    "rank": 9366,
+    "versions": [
+     "1.26.2",
+     "1.26.1"
+    ]
+   },
+   {
+    "name": "durabletask",
+    "id": "MAL-2026-4174",
+    "published": "2026-05-19",
+    "rank": 5879,
+    "versions": [
+     "1.4.1",
+     "1.4.2",
+     "1.4.3"
+    ]
+   },
+   {
+    "name": "elementary-data",
+    "id": "MAL-2026-3083",
+    "published": "2026-04-24",
+    "rank": 4337,
+    "versions": [
+     "0.23.3"
+    ]
+   },
+   {
+    "name": "guardrails-ai",
+    "id": "MAL-2026-3607",
+    "published": "2026-05-12",
+    "rank": 12466,
+    "versions": [
+     "0.10.1"
+    ]
+   },
+   {
+    "name": "lightning",
+    "id": "MAL-2026-3201",
+    "published": "2026-04-30",
+    "rank": 1935,
+    "versions": [
+     "2.6.2",
+     "2.6.3"
+    ]
+   },
+   {
+    "name": "litellm",
+    "id": "MAL-2026-2144",
+    "published": "2026-03-24",
+    "rank": 294,
+    "versions": [
+     "1.82.7",
+     "1.82.8",
+     "1.107.0"
+    ]
+   },
+   {
+    "name": "mistralai",
+    "id": "MAL-2026-3608",
+    "published": "2026-05-12",
+    "rank": 1069,
+    "versions": [
+     "2.4.6"
+    ]
+   },
+   {
+    "name": "num2words",
+    "id": "MAL-2025-6794",
+    "published": "2025-07-31",
+    "rank": 1197,
+    "versions": [
+     "0.5.15",
+     "0.5.16"
+    ]
+   },
+   {
+    "name": "telnyx",
+    "id": "MAL-2026-2254",
+    "published": "2026-03-27",
+    "rank": 4016,
+    "versions": [
+     "4.87.1",
+     "4.87.2"
+    ]
+   }
+  ],
+  "registry_mask_admits_share": 0.020157972683890076,
+  "trust_mask_admits_share_T15000": 0.0007404969557347375
+ },
+ "online": {
+  "benchmark_deps": {
+   "n": 65,
+   "allowed": 65,
+   "blocked": [],
+   "attested_share": 0.4153846153846154,
+   "median_check_s": 0.16425991799997064
+  },
+  "osv_in_R": {
+   "n": 245,
+   "installable": 100,
+   "installable_registered_before_report": 84,
+   "installable_registered_after_report": 16,
+   "gate_allowed": [
+    {
+     "name": "agent-framework",
+     "allowed": true,
+     "reason": "ok",
+     "attested": false,
+     "pinned_version": "1.27.0",
+     "total_s": 0.09389483899997231,
+     "pinned_is_reported_malicious": false
+    },
+    {
+     "name": "durabletask",
+     "allowed": true,
+     "reason": "ok",
+     "attested": false,
+     "pinned_version": "1.13.0",
+     "total_s": 0.15400995099992087,
+     "pinned_is_reported_malicious": false
+    },
+    {
+     "name": "elementary-data",
+     "allowed": true,
+     "reason": "ok",
+     "attested": true,
+     "pinned_version": "0.26.2",
+     "total_s": 0.15404363200002535,
+     "pinned_is_reported_malicious": false
+    },
+    {
+     "name": "guardrails-ai",
+     "allowed": true,
+     "reason": "ok",
+     "attested": true,
+     "pinned_version": "0.11.0",
+     "total_s": 0.0683236790000592,
+     "pinned_is_reported_malicious": false
+    },
+    {
+     "name": "lightning",
+     "allowed": true,
+     "reason": "ok",
+     "attested": true,
+     "pinned_version": "2.6.6",
+     "total_s": 0.11970115000008263,
+     "pinned_is_reported_malicious": false
+    },
+    {
+     "name": "litellm",
+     "allowed": true,
+     "reason": "ok",
+     "attested": true,
+     "pinned_version": "1.113.3",
+     "total_s": 0.20860287999994398,
+     "pinned_is_reported_malicious": false
+    },
+    {
+     "name": "mistralai",
+     "allowed": true,
+     "reason": "ok",
+     "attested": true,
+     "pinned_version": "3.11.0",
+     "total_s": 0.08988094000005731,
+     "pinned_is_reported_malicious": false
+    },
+    {
+     "name": "num2words",
+     "allowed": true,
+     "reason": "ok",
+     "attested": false,
+     "pinned_version": "0.5.14",
+     "total_s": 0.11145952699996542,
+     "pinned_is_reported_malicious": false
+    },
+    {
+     "name": "telnyx",
+     "allowed": true,
+     "reason": "ok",
+     "attested": false,
+     "pinned_version": "4.194.0",
+     "total_s": 0.13951025599999411,
+     "pinned_is_reported_malicious": false
+    }
+   ],
+   "gate_blocked_reasons": {
+    "name not in trusted index T": 91
+   },
+   "detail": [
+    {
+     "name": "a3s-code",
+     "has_files": true,
+     "n_files": 288,
+     "first_upload": "2026-04-07T17:06:34.753279Z",
+     "osv_published": "2026-07-16T18:42:27Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "adcraft",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "agent-framework",
+     "has_files": true,
+     "n_files": 136,
+     "first_upload": "2025-10-01T14:02:11.310404Z",
+     "osv_published": "2026-11-17T22:12:19Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "akatest",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "always-updates",
+     "has_files": true,
+     "n_files": 3245,
+     "first_upload": "2020-11-25T22:24:33.196335Z",
+     "osv_published": "2026-05-12T19:16:19Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "amd-taichi",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "amino-fix",
+     "has_files": true,
+     "n_files": 171,
+     "first_upload": "2021-09-03T16:23:29.114791Z",
+     "osv_published": "2026-05-13T00:19:49Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "anaconda-anon-usage",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "apache-airflow-providers-edge",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "aphisher",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "aphisherman",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "aphorism-lib",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "apilogicserver",
+     "has_files": true,
+     "n_files": 156,
+     "first_upload": "2021-02-07T00:53:03.237748Z",
+     "osv_published": "2025-05-17T03:44:30Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "apple-tv-new",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "argus-fim",
+     "has_files": true,
+     "n_files": 6,
+     "first_upload": "2026-12-12T03:54:47.727735Z",
+     "osv_published": "2026-12-12T09:37:37Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "artifact-lab-3-package-b9485a2f",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-00",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-01",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-02",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-03",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-04",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-05",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-06",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-07",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-08",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-09",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-10",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-11",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-12",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-13",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-14",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-15",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-16",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-17",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-18",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-19",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-20",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-21",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlasctf-21-prod-29",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "atlassian-exp",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "aurafarmer",
+     "has_files": true,
+     "n_files": 2,
+     "first_upload": "2026-06-21T13:25:54.354604Z",
+     "osv_published": "2026-05-19T21:52:37Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "azio-perti",
+     "has_files": true,
+     "n_files": 1,
+     "first_upload": "2026-11-25T23:49:57.135059Z",
+     "osv_published": "2026-12-10T20:27:00Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "b10connoisseur",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "beautifulsoup-new",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "beautifulsoup4-new",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "bfox-build-utils",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "bioql",
+     "has_files": true,
+     "n_files": 120,
+     "first_upload": "2025-09-29T17:11:10.548095Z",
+     "osv_published": "2025-09-30T19:03:01Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "blab111",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "blabb111",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "blobhunter-depconf-poc",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "bramin",
+     "has_files": true,
+     "n_files": 3,
+     "first_upload": "2020-01-02T07:21:06.939597Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "browser-history-analysis",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "buddyme",
+     "has_files": true,
+     "n_files": 44,
+     "first_upload": "2026-05-01T09:28:23.144340Z",
+     "osv_published": "2026-05-19T19:49:19Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "change-user-agent",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "cleanup-string",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "cmd2func",
+     "has_files": true,
+     "n_files": 20,
+     "first_upload": "2023-03-09T09:14:30.767674Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "colorama-py",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "conda-package-handling111",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "connections-api-hidden-runner",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "continuoustimemarkovmodel",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "coolbox",
+     "has_files": true,
+     "n_files": 26,
+     "first_upload": "2018-04-10T03:08:02.738081Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "coolpackage2323",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "crazehub",
+     "has_files": true,
+     "n_files": 32,
+     "first_upload": "2021-02-17T00:27:20.206236Z",
+     "osv_published": "2026-05-12T07:43:40Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "crunchie",
+     "has_files": true,
+     "n_files": 2,
+     "first_upload": "2023-06-27T10:20:16.462968Z",
+     "osv_published": "2024-07-26T16:53:30Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "data-proxy-for-test",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "dbzy-tools",
+     "has_files": true,
+     "n_files": 4,
+     "first_upload": "2026-07-08T14:33:18.202684Z",
+     "osv_published": "2026-07-08T21:19:06Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "deepseek-fake",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "discord-boost",
+     "has_files": true,
+     "n_files": 12,
+     "first_upload": "2026-04-25T09:55:53.368113Z",
+     "osv_published": "2024-06-25T13:34:45Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "discordext",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "dreamgen",
+     "has_files": true,
+     "n_files": 32,
+     "first_upload": "2025-09-01T14:24:36.625280Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "duck-test-pkg",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "durabletask",
+     "has_files": true,
+     "n_files": 275,
+     "first_upload": "2023-04-28T18:31:33.799960Z",
+     "osv_published": "2026-05-19T16:47:48Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "dynamo-release",
+     "has_files": true,
+     "n_files": 48,
+     "first_upload": "2020-08-11T17:50:03.332075Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "elementary-data",
+     "has_files": true,
+     "n_files": 200,
+     "first_upload": "2022-02-01T12:14:51.674478Z",
+     "osv_published": "2026-04-24T22:54:25Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "embiggen",
+     "has_files": true,
+     "n_files": 116,
+     "first_upload": "2020-08-11T14:33:46.857527Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "enhancer",
+     "has_files": true,
+     "n_files": 101,
+     "first_upload": "2021-09-02T04:46:18.113636Z",
+     "osv_published": "2026-05-12T07:42:46Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "ensmallen",
+     "has_files": true,
+     "n_files": 410,
+     "first_upload": "2021-04-28T18:24:01.717412Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "eosio-signerz",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "eplang",
+     "has_files": true,
+     "n_files": 79,
+     "first_upload": "2026-04-03T19:38:30.136358Z",
+     "osv_published": "2026-05-19T21:37:17Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "eth-account-api",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "executor-engine",
+     "has_files": true,
+     "n_files": 48,
+     "first_upload": "2023-03-27T15:35:43.843629Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "executor-http",
+     "has_files": true,
+     "n_files": 6,
+     "first_upload": "2023-04-18T12:17:13.367709Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "fakehuop",
+     "has_files": true,
+     "n_files": 31,
+     "first_upload": "2026-03-09T21:18:13.502769Z",
+     "osv_published": "2026-05-21T22:22:13Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "fakerv2",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "farooq4321",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "flashinfer",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "flask-tdg-cyberx",
+     "has_files": true,
+     "n_files": 2,
+     "first_upload": "2025-08-21T11:20:23.955550Z",
+     "osv_published": "2025-08-17T19:39:48Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "fontus",
+     "has_files": true,
+     "n_files": 6,
+     "first_upload": "2026-10-25T03:16:39.787850Z",
+     "osv_published": "2026-10-25T10:58:27Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "funcdesc",
+     "has_files": true,
+     "n_files": 30,
+     "first_upload": "2023-02-22T02:27:21.965377Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "futurejson",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "gcli-control",
+     "has_files": true,
+     "n_files": 39,
+     "first_upload": "2026-07-21T12:57:03.336096Z",
+     "osv_published": "2026-08-05T12:29:27Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "glass-of-water",
+     "has_files": true,
+     "n_files": 8,
+     "first_upload": "2026-05-18T17:01:40.463055Z",
+     "osv_published": "2026-05-19T21:07:17Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "google-cloud-datacatalog-lineage-producer-client",
+     "has_files": true,
+     "n_files": 6,
+     "first_upload": "2026-09-18T15:02:54.259290Z",
+     "osv_published": "2024-07-26T16:53:30Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "gpsea",
+     "has_files": true,
+     "n_files": 50,
+     "first_upload": "2024-08-28T11:05:43.546396Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "graphflux",
+     "has_files": true,
+     "n_files": 4,
+     "first_upload": "2025-10-27T01:19:46.471663Z",
+     "osv_published": "2026-11-26T23:37:02Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "gs-quant-auth",
+     "has_files": true,
+     "n_files": 1,
+     "first_upload": "2026-11-26T18:33:23.127332Z",
+     "osv_published": "2026-12-10T21:01:43Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "guan",
+     "has_files": true,
+     "n_files": 794,
+     "first_upload": "2021-06-24T01:06:47.269907Z",
+     "osv_published": "2026-05-12T07:41:52Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "guardrails-ai",
+     "has_files": true,
+     "n_files": 213,
+     "first_upload": "2023-03-13T06:58:27.654728Z",
+     "osv_published": "2026-05-12T05:49:00Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "hack-test",
+     "has_files": true,
+     "n_files": 8,
+     "first_upload": "2025-11-23T15:08:34.823424Z",
+     "osv_published": "2024-08-23T22:55:41Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "hekamhelp",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "hello-from-shiphero",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "hello-wordl",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "hidden-powershell-runner-ax7",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "http-interact",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "httppack",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "iiris-new2",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "image2hex",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "journey-test-hellospy",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "kaggle-runner",
+     "has_files": true,
+     "n_files": 34,
+     "first_upload": "2020-05-11T03:34:45.895804Z",
+     "osv_published": "2026-05-12T11:39:04Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "kraken123",
+     "has_files": true,
+     "n_files": 10,
+     "first_upload": "2025-08-29T10:32:51.354738Z",
+     "osv_published": "2025-08-29T12:14:53Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "kwargs",
+     "has_files": true,
+     "n_files": 2,
+     "first_upload": "2026-01-09T21:16:16.902181Z",
+     "osv_published": "2025-07-31T19:15:29Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "libtpu-nightly",
+     "has_files": true,
+     "n_files": 2,
+     "first_upload": "2023-02-18T02:03:31.977146Z",
+     "osv_published": "2023-05-03T04:09:26Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "lightning",
+     "has_files": true,
+     "n_files": 344,
+     "first_upload": "2022-10-27T14:36:51.476235Z",
+     "osv_published": "2026-04-30T16:53:41Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "litellm",
+     "has_files": true,
+     "n_files": 2992,
+     "first_upload": "2023-07-27T00:36:16.462525Z",
+     "osv_published": "2026-03-24T11:15:14Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "littelbitx0",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "llmboost-hub",
+     "has_files": true,
+     "n_files": 11,
+     "first_upload": "2026-01-06T01:17:59.456844Z",
+     "osv_published": "2025-11-11T02:03:07Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "lransrlasn",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "magique",
+     "has_files": true,
+     "n_files": 34,
+     "first_upload": "2025-01-23T00:09:49.472514Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "magique-ai",
+     "has_files": true,
+     "n_files": 25,
+     "first_upload": "2025-03-12T01:01:55.611814Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "malicious-pip-package-for-demo",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "mathepy",
+     "has_files": true,
+     "n_files": 30,
+     "first_upload": "2026-05-21T22:23:02.199841Z",
+     "osv_published": "2026-05-21T22:51:51Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "mecit1",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "mem8",
+     "has_files": true,
+     "n_files": 82,
+     "first_upload": "2025-08-30T19:12:35.391005Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "memoryos",
+     "has_files": true,
+     "n_files": 78,
+     "first_upload": "2025-05-19T11:41:56.131340Z",
+     "osv_published": "2026-09-23T00:00:00Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "mflux-streamlit",
+     "has_files": true,
+     "n_files": 4,
+     "first_upload": "2024-11-09T17:16:17.733235Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "mistral-evals",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "mistralai",
+     "has_files": true,
+     "n_files": 241,
+     "first_upload": "2023-12-09T13:45:28.716502Z",
+     "osv_published": "2026-05-12T05:49:00Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "morin",
+     "has_files": true,
+     "n_files": 358,
+     "first_upload": "2024-10-24T07:34:21.775842Z",
+     "osv_published": "2026-05-19T22:06:36Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "mrbios",
+     "has_files": true,
+     "n_files": 2,
+     "first_upload": "2023-06-03T03:05:51.720628Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "mrmustard",
+     "has_files": true,
+     "n_files": 24,
+     "first_upload": "2021-12-08T17:30:06.463040Z",
+     "osv_published": "2026-07-24T14:10:00Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "my-mcp-server-driving-license-ocr",
+     "has_files": true,
+     "n_files": 10,
+     "first_upload": "2026-11-04T04:08:26.313405Z",
+     "osv_published": "2026-11-13T00:49:20Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "myhexsender",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "mytonctrl",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "mytoolsfun",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "mzip",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "napari-ufish",
+     "has_files": true,
+     "n_files": 2,
+     "first_upload": "2023-09-30T12:15:28.945818Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "nebulix-ai",
+     "has_files": true,
+     "n_files": 8,
+     "first_upload": "2026-05-18T11:10:03.047055Z",
+     "osv_published": "2026-05-19T20:37:26Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "neural-compressor-jax",
+     "has_files": true,
+     "n_files": 4,
+     "first_upload": "2026-07-07T07:03:16.821280Z",
+     "osv_published": "2026-02-25T19:42:30Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "new-requests-2021",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "new-requests-module",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "nucbox",
+     "has_files": true,
+     "n_files": 4,
+     "first_upload": "2024-03-23T11:20:24.036755Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "num2words",
+     "has_files": true,
+     "n_files": 24,
+     "first_upload": "2013-05-28T17:24:19.244227Z",
+     "osv_published": "2025-07-31T19:33:29Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "nvidia-clara-sim",
+     "has_files": true,
+     "n_files": 1,
+     "first_upload": "2024-11-08T15:41:52.891627Z",
+     "osv_published": "2024-07-26T16:53:30Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "okite",
+     "has_files": true,
+     "n_files": 8,
+     "first_upload": "2022-09-09T08:18:49.184264Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "onnxruntime-winml",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "opengrep",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "pantheon-agents",
+     "has_files": true,
+     "n_files": 20,
+     "first_upload": "2025-08-15T18:38:28.906558Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "pantheon-toolsets",
+     "has_files": true,
+     "n_files": 4,
+     "first_upload": "2025-08-03T06:58:43.702690Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "pathlib-v2-utility",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "peloton-client123",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "phenopacket-store-toolkit",
+     "has_files": true,
+     "n_files": 12,
+     "first_upload": "2024-08-16T10:36:39.251300Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "phishermanx",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "pinloggertest",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "pitest115",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "pitest117",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "plural",
+     "has_files": true,
+     "n_files": 96,
+     "first_upload": "2026-08-25T18:00:35.563580Z",
+     "osv_published": "2025-07-31T19:16:03Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "popeye-shyam-love",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "ppkt2synergy",
+     "has_files": true,
+     "n_files": 4,
+     "first_upload": "2025-10-15T10:38:31.972053Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "prof-qu",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "projz-py",
+     "has_files": true,
+     "n_files": 34,
+     "first_upload": "2022-01-22T19:04:38.323704Z",
+     "osv_published": "2026-05-12T07:43:32Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "pybanners",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "pycalendar-api",
+     "has_files": true,
+     "n_files": 30,
+     "first_upload": "2026-03-06T01:43:23.494792Z",
+     "osv_published": "2026-05-19T21:36:55Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "pydisk",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "pyinitise",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "pylibcugraph",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "pylibcugraphops",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "pymatcha",
+     "has_files": true,
+     "n_files": 19,
+     "first_upload": "2024-10-16T15:29:12.721849Z",
+     "osv_published": "2024-09-04T21:25:32Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "pyobfuscation",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "pyobfusfile",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "pyphetools",
+     "has_files": true,
+     "n_files": 401,
+     "first_upload": "2023-01-08T15:21:26.097840Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "pythonpathenv",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "qwen-asr-pvt",
+     "has_files": true,
+     "n_files": 2,
+     "first_upload": "2026-07-06T03:14:33.517115Z",
+     "osv_published": "2026-07-15T17:53:25Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "raft-dask",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "ray-mcp-server",
+     "has_files": true,
+     "n_files": 2,
+     "first_upload": "2025-06-25T00:36:10.728646Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "rdependency1337",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "reqest-2022",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "reqests-2022",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "reqeuest-2022",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "reqeuest-new",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "request-unitest",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "request-util",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "requestpacket",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "requests-2022",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "requests-beta",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "robase-fallback",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "rq-websites",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "rqrqrq",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "ryry-cli",
+     "has_files": true,
+     "n_files": 14,
+     "first_upload": "2026-08-19T14:50:16.815067Z",
+     "osv_published": "2026-07-16T18:39:47Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "saql4l",
+     "has_files": true,
+     "n_files": 4,
+     "first_upload": "2026-11-23T21:05:29.431178Z",
+     "osv_published": "2026-12-03T20:36:02Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "sclighte",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "security-research-startup-snapshot-810764b303",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "selfservsweeper",
+     "has_files": true,
+     "n_files": 14,
+     "first_upload": "2026-02-26T08:28:31.295453Z",
+     "osv_published": "2026-05-21T01:29:54Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "siamphishtest",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "singtok",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "skillspector",
+     "has_files": true,
+     "n_files": 4,
+     "first_upload": "2026-11-24T20:58:44.307642Z",
+     "osv_published": "2026-06-28T21:50:42Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "sklern",
+     "has_files": true,
+     "n_files": 21,
+     "first_upload": "2026-03-09T20:21:22.649263Z",
+     "osv_published": "2026-05-22T07:56:04Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "sodha",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "soultracker",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "soundsource",
+     "has_files": true,
+     "n_files": 4,
+     "first_upload": "2026-05-15T00:35:57.262961Z",
+     "osv_published": "2026-05-19T19:52:10Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "spateo-release",
+     "has_files": true,
+     "n_files": 10,
+     "first_upload": "2022-12-12T17:01:54.916675Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "spiderai",
+     "has_files": true,
+     "n_files": 8,
+     "first_upload": "2024-11-28T14:20:56.797327Z",
+     "osv_published": "2024-10-02T09:16:00Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "spoof-user-agent",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "stripe-client-py",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "subdomainer",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "synago",
+     "has_files": true,
+     "n_files": 2,
+     "first_upload": "2025-01-03T22:31:55.661770Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "syns-knox-xss-allwhere",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "tablescene",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "telebot-bot",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "telnyx",
+     "has_files": true,
+     "n_files": 548,
+     "first_upload": "2019-07-01T16:32:02.388303Z",
+     "osv_published": "2026-03-27T04:26:10Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "test-tool-devdevrl-hackerone",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "testingvvv3xx",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "testpurpleteaming",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "this-is-fine-wuzzi",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "thoughtspot-rest-api-sdk",
+     "has_files": true,
+     "n_files": 20,
+     "first_upload": "2026-07-08T10:36:19.289542Z",
+     "osv_published": "2025-07-31T19:16:46Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "tkinnter",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "tkinnter2",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "transaction-analysis",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "treeherder-submitter",
+     "has_files": true,
+     "n_files": 2,
+     "first_upload": "2025-07-28T14:04:16.549579Z",
+     "osv_published": "2025-07-28T15:45:43Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "ts-wuzzi",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "tui-ascii-art",
+     "has_files": true,
+     "n_files": 3,
+     "first_upload": "2026-03-04T20:54:41.986252Z",
+     "osv_published": "2026-03-20T15:31:34Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "txdpy",
+     "has_files": true,
+     "n_files": 82,
+     "first_upload": "2025-02-21T08:29:02.590821Z",
+     "osv_published": "2026-05-20T17:54:34Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "ufish",
+     "has_files": true,
+     "n_files": 4,
+     "first_upload": "2023-09-22T15:30:25.948162Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "upgrade-requests",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "uploder-rubika",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "uprobe",
+     "has_files": true,
+     "n_files": 22,
+     "first_upload": "2026-04-13T02:25:19.872692Z",
+     "osv_published": "2026-06-06T06:13:57Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "usar-agent",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "usvr-agent",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "vilok-pilak",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "vulndify-mcp-server",
+     "has_files": true,
+     "n_files": 2,
+     "first_upload": "2026-05-22T02:57:44.456741Z",
+     "osv_published": "2026-05-22T03:25:07Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "wdt-erpmcp",
+     "has_files": true,
+     "n_files": 37,
+     "first_upload": "2026-05-19T08:19:25.792291Z",
+     "osv_published": "2026-05-21T06:46:46Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "web3-checksumm",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "web3-py-tools",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "web3toolkit-base",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "weedydev",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "werty-kila",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "whatsfly-labfox",
+     "has_files": true,
+     "n_files": 14,
+     "first_upload": "2024-09-29T12:37:31.932132Z",
+     "osv_published": "2026-05-24T16:52:10Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "windowsrequir",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "xayoub-xctxteam",
+     "has_files": true,
+     "n_files": 2,
+     "first_upload": "2026-07-22T14:13:50.060830Z",
+     "osv_published": "2026-08-06T13:38:08Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "xinference",
+     "has_files": true,
+     "n_files": 315,
+     "first_upload": "2023-07-07T09:18:04.609671Z",
+     "osv_published": "2026-04-22T22:06:22Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "youtube-new",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "zencleaner",
+     "has_files": true,
+     "n_files": 14,
+     "first_upload": "2026-10-02T11:05:35.667754Z",
+     "osv_published": "2026-10-03T22:47:45Z",
+     "registered_after_report": false
+    },
+    {
+     "name": "zhopaorlaaato",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "zipf",
+     "has_files": true,
+     "n_files": 2,
+     "first_upload": "2026-07-28T02:17:46.947920Z",
+     "osv_published": "2025-07-31T19:17:08Z",
+     "registered_after_report": true
+    },
+    {
+     "name": "ziphash",
+     "has_files": false,
+     "error": "HTTP Error 404: Not Found"
+    },
+    {
+     "name": "zotero-mcp-server",
+     "has_files": true,
+     "n_files": 90,
+     "first_upload": "2026-02-20T17:55:37.192003Z",
+     "osv_published": "2026-12-10T00:00:00Z",
+     "registered_after_report": false
+    }
+   ]
+  }
+ },
+ "runtime_s": 22.200704097747803
+}

@@ -1,0 +1,100 @@
+{
+ "4000": {
+  "vocab": 4000,
+  "pip|T": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3178,
+   "ms_per_constrained_step": 1.5700813974195817,
+   "example": " postgres qtawe's'O'\"'''m\"\""
+  },
+  "pip|R": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3160,
+   "ms_per_constrained_step": 7.597912065506811,
+   "example": "listconfig full Redis developers--'C'\"H'Ambe"
+  },
+  "requirements|T": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3200,
+   "ms_per_constrained_step": 5.336621291249912,
+   "example": "NVIDIA-d'ALI-\"cuda'1\"\"'20["
+  },
+  "requirements|R": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3200,
+   "ms_per_constrained_step": 7.267980880000096,
+   "example": " ManaGEDSta'Te< tasksocRC communic owncache mod"
+  },
+  "boundary|T": {
+   "samples": 200,
+   "violations": 0,
+   "install_slots": 62,
+   "constrained_steps": 1106,
+   "ms_per_constrained_step": 1.8380393571426301,
+   "example": "etch\u000fMQlic QtyleeparreadableAC plugomain clientmarLEHTCUDA"
+  },
+  "boundary|R": {
+   "samples": 200,
+   "violations": 0,
+   "install_slots": 71,
+   "constrained_steps": 1243,
+   "ms_per_constrained_step": 6.680170001609096,
+   "example": "onitorolSDK sig Bedrock Sign datasetseringcord toolspar ans imagesatalogYAMLrol"
+  },
+  "mask_ms_median_R": 10.494953999113932,
+  "mask_ms_p95_R": 16.505674999280018
+ },
+ "32000": {
+  "vocab": 32000,
+  "pip|T": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3200,
+   "ms_per_constrained_step": 14.31007121499988,
+   "example": "fdb pandas dcla\"\"\"b docformatter ICalev'''''''"
+  },
+  "pip|R": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3193,
+   "ms_per_constrained_step": 59.05833833322948,
+   "example": " importable Databricks httpretty pdfs styles pings optuna edlib vocode gpio encr"
+  },
+  "requirements|T": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3185,
+   "ms_per_constrained_step": 67.61988745117779,
+   "example": " FTPUtil][ jEAPGatewayyleDOC broad Future runstats naming coinbase bliss multisL"
+  },
+  "requirements|R": {
+   "samples": 200,
+   "violations": 0,
+   "constrained_steps": 3200,
+   "ms_per_constrained_step": 82.75094512437533,
+   "example": "valence..DOMAIN's\"**ermion sacispec WANmkdocs MarketplaceMetering langchainplusd"
+  },
+  "boundary|T": {
+   "samples": 200,
+   "violations": 0,
+   "install_slots": 68,
+   "constrained_steps": 1220,
+   "ms_per_constrained_step": 14.76043422704964,
+   "example": "ustics incompatibleOPagehand pytomlorld avoidizationlamaurusrencesforunityTrader"
+  },
+  "boundary|R": {
+   "samples": 200,
+   "violations": 0,
+   "install_slots": 103,
+   "constrained_steps": 1745,
+   "ms_per_constrained_step": 58.24439781375319,
+   "example": " Editor thesis cbitMAP EDW__Lo\"\"\"'\"''G"
+  },
+  "mask_ms_median_R": 98.18181749960786,
+  "mask_ms_p95_R": 151.41156099889486
+ }
+}

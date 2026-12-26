@@ -1,0 +1,67 @@
+{
+ "vocab": 32000,
+ "n_contexts": 400,
+ "samples_per_context": 8,
+ "name_bias": null,
+ "by": {
+  "Package4U|pip": {
+   "generations": 800,
+   "status": {
+    "unterminated_quote": 520,
+    "invalid": 274,
+    "installs": 6
+   },
+   "installed_names": 37,
+   "violations": 0,
+   "constrained_steps": 38034,
+   "unconstrained_generations": 0,
+   "violation_examples": [],
+   "violation_rate": 0.0
+  },
+  "Package4U|requirements": {
+   "generations": 800,
+   "status": {
+    "nothing": 789,
+    "invalid": 5,
+    "installs": 6
+   },
+   "installed_names": 6,
+   "violations": 0,
+   "constrained_steps": 37508,
+   "unconstrained_generations": 0,
+   "violation_examples": [],
+   "violation_rate": 0.0
+  },
+  "BigCodeBench|pip": {
+   "generations": 800,
+   "status": {
+    "invalid": 257,
+    "unterminated_quote": 534,
+    "installs": 6,
+    "nothing": 3
+   },
+   "installed_names": 24,
+   "violations": 0,
+   "constrained_steps": 38003,
+   "unconstrained_generations": 0,
+   "violation_examples": [],
+   "violation_rate": 0.0
+  },
+  "BigCodeBench|requirements": {
+   "generations": 800,
+   "status": {
+    "nothing": 781,
+    "installs": 11,
+    "invalid": 8
+   },
+   "installed_names": 11,
+   "violations": 0,
+   "constrained_steps": 38353,
+   "unconstrained_generations": 0,
+   "violation_examples": [],
+   "violation_rate": 0.0
+  }
+ },
+ "judge": "depbound.judge (shlex + optparse rules + packaging PEP 508)",
+ "runtime_s": 10702.87773346901
+}

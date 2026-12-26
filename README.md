@@ -1,5 +1,7 @@
 # Bounded Dependency Hallucination: code, data and results
 
+**Archived on Zenodo:** https://doi.org/10.5281/zenodo.25655978
+
 Code, data and result files for the paper
 
 > Md. Badiuzzaman Biplob and Atiqur Rahman. *Bounded Dependency Hallucination: Certified Trust-Gated Decoding,

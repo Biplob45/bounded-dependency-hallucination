@@ -105,7 +105,7 @@ c = G["abm_corr"]
 mac("ABMPearson", f(c["pearson"], 3)); mac("ABMSpearman", f(c["spearman"], 3)); mac("ABMMedErr", f(100 * c["median_abs_rel_err"], 1))
 rows = []
 for r in G["sensitivity"]:
-    rows.append(f"{r['c_over_v']:g} & {r['lifetime_days']:g} & {sfmt(r['s_star_a0'])} & {sfmt(r['s_star_a7'])} & {sfmt(r['s_star_a30'])} \\\\")
+    rows.append(f"{r['c_over_v']:g} & {r['lifetime_days']:g} & {sfmt(r['s_star_a0'])} & {sfmt(r['s_star_a7'])} & {sfmt(r['s_star_a30'])} & {sfmt(r['s_star_a90'])} & {sfmt(r['s_star_a180'])} \\\\")
 open(f"{out}/game_sensitivity.tex", "w").write("\n".join(rows) + "\n")
 mac("SStarSevenPhiZero", sfmt(zs["0.0"]["7"])); mac("SStarNinetyPhiZero", sfmt(zs["0.0"]["90"])); mac("SStarNinetyPhiHalf", sfmt(zs["0.5"]["90"]))
 

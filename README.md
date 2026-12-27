@@ -4,7 +4,7 @@
 
 Code, data and result files for the paper
 
-> Md. Badiuzzaman Biplob and Atiqur Rahman. *Bounded Dependency Hallucination: Certified Trust-Gated Decoding,
+> Atiqur Rahman and Md. Badiuzzaman Biplob. *Bounded Dependency Hallucination: Certified Trust-Gated Decoding,
 > Squat Amplification, and a Model-Checked Install Gate for LLM-Generated Code.* Manuscript submitted to IEEE
 > Transactions on Dependable and Secure Computing.
 
